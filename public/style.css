@@ -27,6 +27,18 @@
 .full-list[open ] summary span{transform:rotate(45deg)}
 .full-list .brand-grid{margin-top:30px}
 
+/* Work with me: dual-track section */
+.work-with-me{padding:90px 0;border-top:1px solid var(--line)}
+.work-with-me h2{margin-top:35px}
+.work-with-me .thesis{font-size:18px;color:var(--muted);max-width:720px}
+.tracks{display:grid;grid-template-columns:repeat(2,1fr);gap:55px;margin-top:55px}
+.track{border-top:1px solid var(--line);padding-top:20px}
+.track span{font-size:11px;color:var(--muted)}
+.track h3{font-size:29px;margin:30px 0 20px}
+.track p{color:var(--muted);font-size:14px}
+.track .text-link{margin-top:18px;margin-right:35px}
+@media(max-width:800px){.work-with-me{padding:60px 0}.tracks{grid-template-columns:1fr;gap:25px;margin-top:40px}.track h3{margin-top:15px}}
+
 /* Detail page lists and status badge */
 .detail-grid ul{margin:0 0 28px;padding-left:20px}
 .detail-grid li{color:var(--muted);margin-bottom:10px;max-width:660px}
