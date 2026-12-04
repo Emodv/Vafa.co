@@ -61,7 +61,8 @@
     "Marketing Lead at 416-Flowers.com",
     "Client work includes Granado's (Meta ads), Intuitus Cyber, Toronto Gold Bullion, and Mandarin Restaurants"
    ],
-   "badge": "Active"
+   "badge": "Active",
+   "result": "Client work: Granado's, Intuitus Cyber, Toronto Gold Bullion, Mandarin Restaurants"
   },
   {
    "slug": "canada-business-loan",
@@ -83,7 +84,8 @@
     "First funding closed November 2026: $82,537 arranged through Driven",
     "Funding bar: businesses 12+ months old, consistently $15,000 a month"
    ],
-   "badge": "Active"
+   "badge": "Active",
+   "result": "First funding Nov 2026 · $82,537 arranged via Driven"
   },
   {
    "slug": "cityverified",
@@ -104,7 +106,8 @@
     "59 local-business entries with verified structured facts published (November 2026)",
     "Built for AI agents and search engines, not just human readers"
    ],
-   "badge": "In development"
+   "badge": "In development",
+   "result": "59 entries published · Nov 2026"
   }
  ],
  "experience": [
