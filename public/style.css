@@ -46,3 +46,57 @@
 .detail-grid h2:first-child{margin-top:0}
 .detail-grid h3{font-size:24px;margin:28px 0 12px}
 .status-badge{display:inline-block;border:1px solid var(--gold);padding:4px 12px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+
+/* Portfolio refresh: editorial typography with proof near the top. */
+:root{--proof-ink:#192c25;--proof-accent:#68512d;--proof-gold:#e0c99b;--proof-paper:#fbf8ef}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.portfolio-hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(280px,.85fr);gap:clamp(26px,6vw,92px);align-items:center;padding:clamp(48px,7vw,100px) 0 clamp(44px,7vw,92px)}
+.portfolio-kicker{color:var(--proof-accent);font-weight:700;display:flex;align-items:center;gap:12px;margin-bottom:20px}
+.portfolio-kicker>span{width:24px;height:1px;background:currentColor;flex:0 0 auto}
+.portfolio-hero h1{font-size:clamp(51px,6.2vw,94px);line-height:.98;letter-spacing:-.064em;margin:0 0 24px;max-width:740px;text-wrap:balance}
+.portfolio-hero h1 em,.portfolio-work h2 em,.portfolio-about h2 em{color:#4b6051}
+.portfolio-intro{max-width:57ch;font-size:clamp(16px,1.45vw,19px);line-height:1.6;color:#4c544a;margin:0 0 28px}
+.portfolio-actions{display:flex;align-items:center;flex-wrap:wrap;gap:14px 20px}
+.portfolio-button,.portfolio-alt{display:inline-flex;align-items:center;justify-content:space-between;gap:14px;min-height:46px;font-size:13px;font-weight:700;line-height:1.4}
+.portfolio-button{padding:0 17px;background:var(--proof-ink);color:#fffdf3;box-shadow:inset 0 0 0 1px var(--proof-ink)}
+.portfolio-button:hover{background:#304a3d}
+.portfolio-alt{color:var(--proof-ink);border-bottom:1px solid #8b7653;align-self:start}
+.portfolio-button:focus-visible,.portfolio-alt:focus-visible,.portfolio-case:focus-visible{outline:2px solid #75562a;outline-offset:4px}
+.signature-proof{isolation:isolate;position:relative;overflow:hidden;display:grid;min-height:350px;gap:30px;grid-template-rows:auto 1fr auto;padding:clamp(24px,3.4vw,50px);background:var(--proof-ink);color:#f7f2e6;border:1px solid #263e34}
+.signature-mark{position:absolute;z-index:-1;inset:auto -47px -34px auto;opacity:.26;color:var(--proof-gold);width:75%;height:auto;pointer-events:none}
+.signature-proof .eyebrow{color:var(--proof-gold);margin:0}
+.signature-result{align-self:end}
+.signature-result p:last-child{max-width:27ch;margin:10px 0 0;color:#ece6d8;font-size:15px;line-height:1.5}
+.signature-metric{font:clamp(31px,4.8vw,67px)/1.04 Georgia,serif;letter-spacing:-.055em;margin:0;white-space:nowrap}
+.signature-metric>span[aria-hidden="true"]{color:var(--proof-gold);font-size:.72em}
+.signature-proof>a{justify-self:start;color:#fff9ec;border-top:1px solid #9a997b;padding-top:12px;min-height:40px;font-size:13px;display:inline-flex;gap:14px}
+.signature-proof>a:focus-visible{outline-color:#f2d8a4}
+.portfolio-work{padding:28px 0 clamp(56px,8vw,110px);border-top:1px solid #bfb9a6}
+.portfolio-section-head{display:grid;grid-template-columns:1fr auto;gap:7px 22px;align-items:end;margin-bottom:22px}
+.portfolio-section-head>.eyebrow{grid-column:1/-1;color:var(--proof-accent);margin:0}
+.portfolio-section-head h2,.portfolio-about h2{margin:0;font-size:clamp(36px,4.7vw,63px)}
+.portfolio-section-head .portfolio-alt{align-self:end}
+.portfolio-cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.portfolio-case{display:flex;flex-direction:column;min-height:260px;padding:clamp(17px,2.25vw,32px);border:1px solid #c9c1ac;background:var(--proof-paper);transition:background .18s,border-color .18s}
+.portfolio-case:hover{background:#f1ecdf;border-color:#8b7653;text-decoration:none}
+.portfolio-case .eyebrow{font-size:10px;letter-spacing:.13em;color:var(--proof-accent);font-weight:700;margin-bottom:20px}
+.portfolio-case h3{font-size:clamp(26px,2.8vw,40px);margin-bottom:12px}
+.portfolio-case>p:not(.eyebrow){color:#4c544a;font-size:15px;line-height:1.55;margin-bottom:18px}
+.portfolio-case-link{margin-top:auto;display:flex;justify-content:space-between;gap:12px;border-top:1px solid #c9c1ac;padding-top:11px;color:var(--proof-ink);font-size:13px;font-weight:700}
+.portfolio-about{display:grid;grid-template-columns:1fr 3fr;gap:30px;padding:clamp(36px,6vw,72px) 0;border-top:1px solid #bfb9a6}
+.portfolio-about>.eyebrow{color:var(--proof-accent)}
+.portfolio-about h2{margin-bottom:17px}
+.portfolio-about div>p{max-width:57ch;color:#4c544a;margin-bottom:10px}
+.portfolio-contact{padding:clamp(54px,7vw,96px) 0;background:#e9e4d6}
+.portfolio-contact .eyebrow{color:var(--proof-accent)}
+.portfolio-contact h2{margin:12px 0 25px}
+.portfolio-contact-paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.portfolio-contact article{background:var(--proof-paper);padding:clamp(17px,2.6vw,34px);border:1px solid #c9c1ac}
+.portfolio-contact h3{font-size:clamp(29px,3.25vw,44px);margin-bottom:13px}
+.portfolio-contact article p{margin-bottom:8px;color:#4c544a}
+.portfolio-contact-links{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:18px;font-size:14px}
+.portfolio-contact-links a{display:inline-flex;align-items:center;min-height:44px}
+.personal-note>.eyebrow,.personal-note .eyebrow{color:var(--proof-accent)}
+@media(max-width:900px){.portfolio-hero{grid-template-columns:minmax(0,1fr) minmax(230px,.66fr);gap:22px}.portfolio-hero h1{font-size:clamp(44px,6.7vw,68px)}.signature-proof{min-height:290px}.signature-metric{font-size:clamp(30px,4.6vw,49px)}}
+@media(max-width:680px){.portfolio-hero{grid-template-columns:1fr;padding:38px 0 43px;gap:24px}.portfolio-hero h1{font-size:clamp(39px,10vw,60px);margin-bottom:18px;text-wrap:initial}.portfolio-hero .portfolio-intro{margin-bottom:17px}.portfolio-kicker{margin-bottom:15px}.signature-proof{min-height:213px;gap:14px;padding:21px}.signature-metric{font-size:clamp(37px,8vw,55px)}.signature-mark{width:45%}.portfolio-section-head{grid-template-columns:1fr;align-items:start}.portfolio-section-head h2{margin-bottom:3px}.portfolio-section-head .portfolio-alt{justify-self:start}.portfolio-cases,.portfolio-about,.portfolio-contact-paths{grid-template-columns:1fr}.portfolio-case{min-height:0}.portfolio-about{gap:4px}.portfolio-about>.eyebrow{margin:0 0 9px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.portfolio-case{transition:none}}
