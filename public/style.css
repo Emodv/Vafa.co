@@ -279,3 +279,7 @@ html[data-theme="light"] .loop-diagram text[fill="#f7f2e6"]{fill:#f7f2e6}
 
 /* Mobile header: five links + toggle must fit 390px — tighten the nav gap and shrink the toggle */
 @media(max-width:800px){.theme-toggle{width:40px;height:40px;margin-left:0}header nav{gap:14px}}
+
+/* About portrait */
+.portrait{margin:0 0 50px;max-width:360px}
+.portrait img{display:block;width:100%;height:auto;border:1px solid var(--line)}
