@@ -142,7 +142,7 @@
    "relationship": "Employer · Senior Growth Marketing Manager, 2018–2022",
    "industry": "Technology",
    "kind": "Career",
-   "text": "Senior Growth Marketing Manager, 2018 to 2022. Affiliate revenue up 75 percent and CPC down 45 percent across five high-traffic consumer properties. Led a Black Friday program of about $1.5M, scaling only while the roughly 3 to 1 revenue line held.",
+   "text": "Senior Growth Marketing Manager, 2018 to 2022. Joined the Commerce department as employee #4 and grew with it to 30+ people. Affiliate revenue up 75 percent and CPC down 45 percent across five high-traffic consumer properties. Led a Black Friday program of about $1.5M, scaling only while the roughly 3 to 1 revenue line held.",
    "business": "Technology · Business / brand",
    "featured": true,
    "case_study": "/case-studies/verticalscope/"
@@ -339,16 +339,15 @@
    "relationship": "VerticalScope property · 2018–2022",
    "industry": "Automotive",
    "kind": "VerticalScope property",
-   "text": "VerticalScope property. Affiliate and programmatic growth across a high-traffic consumer audience.",
-   "business": "Automotive · Business / brand",
-   "contribution_status": "Details to document"
+   "text": "VerticalScope property. Automotive media. Affiliate and programmatic growth across a high-traffic automotive audience.",
+   "business": "Automotive · Business / brand"
   },
   {
    "name": "RedFlagDeals",
    "relationship": "VerticalScope property · 2018–2022",
    "industry": "Technology",
    "kind": "VerticalScope property",
-   "text": "VerticalScope property. Affiliate and programmatic growth across a high-traffic consumer audience.",
+   "text": "VerticalScope property. Canada’s largest bargain-hunting community. Affiliate growth and programmatic arbitrage across a high-traffic consumer audience.",
    "business": "Technology · Business / brand"
   },
   {
@@ -505,9 +504,8 @@
    "relationship": "VerticalScope property · 2018–2022",
    "industry": "Technology",
    "kind": "VerticalScope property",
-   "text": "VerticalScope property. Affiliate and programmatic growth across a high-traffic consumer audience.",
-   "business": "Technology · Business / brand",
-   "contribution_status": "Details to document"
+   "text": "VerticalScope property. Healthcare review platform. Affiliate and programmatic growth across a high-traffic consumer audience.",
+   "business": "Technology · Business / brand"
   },
   {
    "name": "VEGAIN",
@@ -544,18 +542,56 @@
    "relationship": "VerticalScope property · 2018–2022",
    "industry": "Commerce",
    "kind": "VerticalScope property",
-   "text": "VerticalScope property. Affiliate and programmatic growth across a high-traffic consumer audience.",
-   "business": "Commerce · Business / brand",
-   "contribution_status": "Details to document"
+   "text": "VerticalScope property. Affiliate review site for fitness equipment — treadmills, ellipticals, exercise bikes, and rowing machines. Qualified traffic to roundup reviews, clicked out to Amazon, Walmart, Best Buy, Sole Fitness, NordicTrack, Echelon, Peloton, and Bowflex.",
+   "business": "Commerce · Business / brand"
   },
   {
    "name": "FitRated",
    "relationship": "VerticalScope property · 2018–2022",
    "industry": "Commerce",
    "kind": "VerticalScope property",
-   "text": "VerticalScope property. Affiliate and programmatic growth across a high-traffic consumer audience.",
-   "business": "Commerce · Business / brand",
-   "contribution_status": "Details to document"
+   "text": "VerticalScope property. Affiliate review site for fitness equipment. Qualified traffic to roundup reviews, clicked out to retail and brand partners.",
+   "business": "Commerce · Business / brand"
+  },
+  {
+   "name": "TheSleepJudge.com",
+   "relationship": "VerticalScope property · 2018–2022",
+   "industry": "Commerce",
+   "kind": "VerticalScope property",
+   "text": "VerticalScope property. Affiliate review site for mattresses. Qualified traffic to mattress roundups, clicked out to Saatva, Avocado, Nectar, GhostBed, Helix, Nest Bedding, Casper, and DreamCloud.",
+   "business": "Commerce · Business / brand"
+  },
+  {
+   "name": "Toyota Nation",
+   "relationship": "VerticalScope property · 2018–2022",
+   "industry": "Automotive",
+   "kind": "VerticalScope property",
+   "text": "VerticalScope property. Toyota owners forum. Programmatic arbitrage: long-tail search traffic bought for pennies, monetized with programmatic ads.",
+   "business": "Automotive · Business / brand"
+  },
+  {
+   "name": "WatchUSeek",
+   "relationship": "VerticalScope property · 2018–2022",
+   "industry": "Commerce",
+   "kind": "VerticalScope property",
+   "text": "VerticalScope property. Watch collectors forum. Programmatic arbitrage: long-tail search traffic bought for pennies, monetized with programmatic ads.",
+   "business": "Commerce · Business / brand"
+  },
+  {
+   "name": "AVS Forum",
+   "relationship": "VerticalScope property · 2018–2022",
+   "industry": "Technology",
+   "kind": "VerticalScope property",
+   "text": "VerticalScope property. Home theatre and consumer electronics community. Programmatic arbitrage: long-tail search traffic bought for pennies, monetized with programmatic ads.",
+   "business": "Technology · Business / brand"
+  },
+  {
+   "name": "Bimmerfest",
+   "relationship": "VerticalScope property · 2018–2022",
+   "industry": "Automotive",
+   "kind": "VerticalScope property",
+   "text": "VerticalScope property. BMW enthusiast community. Programmatic arbitrage: long-tail search traffic bought for pennies, monetized with programmatic ads.",
+   "business": "Automotive · Business / brand"
   },
   {
    "name": "Mr. Rooter",
