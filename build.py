@@ -28,13 +28,11 @@ def rows():
 body='''<section class="portfolio-hero wrap" aria-labelledby="hero-title">
   <div class="portfolio-hero-main">
     <p class="hero-name">Emod Vafa</p>
-    <p class="hero-role">Growth Marketing Executive &amp; Founder · Toronto, Canada</p>
     <h1 id="hero-title">I build teams that turn demand into <em>revenue</em>.</h1>
-    <p class="portfolio-intro">15+ years in customer acquisition, marketing leadership, and building businesses.</p>
-    <div class="portfolio-actions"><a class="portfolio-button" href="https://cal.com/emodvafa">Discuss an opportunity. [[AR]]</a><a class="portfolio-alt" href="#work">Explore my work. [[AR]]</a></div>
-    <p class="hero-cred">Former Director of Marketing, <a href="/case-studies/intercap/">Intercap</a></p>
+    <div class="portfolio-actions"><a class="portfolio-button" href="https://cal.com/emodvafa">Discuss an opportunity. [[AR]]</a></div>
   </div>
 </section>
+<p class="hero-next wrap"><a class="portfolio-alt" href="#work">Explore my work. [[AR]]</a></p>
 <section class="wrap portfolio-work" id="work" aria-labelledby="work-title">
   <div class="portfolio-section-head"><p class="eyebrow">02 / Selected work</p><h2 id="work-title">Three growth problems.<br>Three different <em>answers</em>.</h2><a class="portfolio-alt" href="/experience/">Full experience [[AR]]</a></div>
   <div class="spotlight" aria-label="Intercap result, before and after">
