@@ -28,7 +28,7 @@ def rows():
 body='''<section class="portfolio-hero wrap" aria-labelledby="hero-title">
   <div class="portfolio-hero-main">
     <p class="hero-name">Emod Vafa</p>
-    <h1 id="hero-title">I build teams that turn demand into <em>revenue</em>.</h1>
+    <h1 id="hero-title">I build AI engines that turn demand into <em>compounding revenue</em>.</h1>
     <div class="portfolio-actions"><a class="portfolio-button" href="https://cal.com/emodvafa">Discuss an opportunity. [[AR]]</a></div>
   </div>
 </section>
