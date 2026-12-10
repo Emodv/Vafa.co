@@ -43,14 +43,31 @@ def credibility_section():
   face=('<img src="'+html.escape(e['logo'])+'" alt="'+html.escape(name)+'" width="160" height="48" loading="lazy">' if e.get('logo') else '<span class="brand-wordmark">'+html.escape(name)+'</span>')
   brands.append('<a class="credibility-brand" href="/experience/?brand='+quote(name)+'#collection-title" aria-label="Explore my experience with '+html.escape(name)+'">'+face+'</a>')
  return '<section class="wrap credibility" aria-labelledby="credibility-title"><div class="credibility-heading"><p class="eyebrow">Across industries</p><h2 id="credibility-title">Different industries.<br>The same focus on <em>growth</em>.</h2><p>Experience across career roles, agency accounts, and client engagements.</p></div><div class="industry-grid" aria-label="Explore experience by industry">'+tiles+'</div><div class="credibility-brands"><div class="credibility-brands-heading"><h3>Selected brands &amp; businesses</h3><a class="portfolio-alt" href="/experience/">Explore experience [[AR]]</a></div><div class="credibility-brand-grid">'+''.join(brands)+'</div><p class="credibility-note">Career roles and client work. Select a business to see the relationship and contribution.</p></div></section>'
-body='''<section class="portfolio-hero wrap" aria-labelledby="hero-title">
-  <div class="portfolio-hero-main">
-    <p class="hero-name">Emod Vafa</p>
-    <h1 id="hero-title">I build AI engines that turn demand into <em>compounding revenue</em>.</h1>
-    <div class="portfolio-actions"><a class="portfolio-button" href="https://cal.com/emodvafa">Discuss an opportunity. [[AR]]</a></div>
+body='''<section class="orbit-hero" aria-labelledby="hero-title">
+  <div class="orbit-glow" aria-hidden="true"></div>
+  <div class="orbit-intro wrap">
+    <svg class="orbit-globe" viewBox="0 0 160 160" width="112" height="112" aria-hidden="true" focusable="false">
+      <defs><radialGradient id="globe-shade" cx="32%" cy="25%" r="80%"><stop stop-color="#333c48"/><stop offset=".65" stop-color="#161c24"/><stop offset="1" stop-color="#0d1118"/></radialGradient><pattern id="globe-dots" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#d5e5ed"/></pattern><clipPath id="globe-clip"><circle cx="80" cy="80" r="67"/></clipPath></defs>
+      <circle cx="80" cy="80" r="67" fill="url(#globe-shade)" stroke="#76899c" stroke-opacity=".22"/>
+      <g clip-path="url(#globe-clip)" fill="url(#globe-dots)"><path d="m20 43 17-17 27-9 12 9-4 15-12 4-8 13 4 12-11 8-8-11-10-4Zm34 35 16 8 9 17-4 15-11 23-7-13 2-19-9-16ZM85 26l17-6 24 12 17 18-7 16-20-3-10 11-14-9 1-15-12-8Zm12 45 21 3 9 19-12 28-12-7-6-19Zm29 43 17-2 9 13-15 9-14-7Z"/></g>
+      <ellipse cx="80" cy="80" rx="31" ry="67" fill="none" stroke="#b6cee1" stroke-opacity=".07"/><ellipse cx="80" cy="80" rx="67" ry="22" fill="none" stroke="#b6cee1" stroke-opacity=".07"/>
+    </svg>
+    <p class="orbit-name">Emod Vafa <span>Growth Executive &amp; Entrepreneur</span></p>
+    <h1 id="hero-title">Intelligent systems.<br>Meaningful growth.</h1>
+    <p class="orbit-deck">I build teams, businesses, and AI-powered revenue systems.</p>
+    <a class="orbit-cta" href="https://cal.com/emodvafa">Let’s build what’s next [[AR]]</a>
+  </div>
+  <div class="orbit-explore wrap">
+    <div class="orbit-rail-heading"><h2>Explore the work</h2><div class="orbit-controls"><button type="button" data-orbit-direction="-1" aria-label="Previous work card">[[CHEVL]]</button><button type="button" data-orbit-direction="1" aria-label="Next work card">[[CHEVR]]</button></div></div>
+    <div class="orbit-rail" tabindex="0" role="region" aria-label="Explore Emod’s work; swipe or use the arrow buttons">
+      <a class="orbit-card" href="/case-studies/intercap/"><span class="orbit-card-icon" aria-hidden="true">01</span><h3>Growth leadership</h3><p>Building teams and revenue systems. The Intercap case study.</p><span class="orbit-card-link">See the work [[AR]]</span></a>
+      <a class="orbit-card" href="/#ventures"><span class="orbit-card-icon" aria-hidden="true">02</span><h3>Independent ventures</h3><p>Banoo, Canada Business Loan, and CityVerified.</p><span class="orbit-card-link">Explore ventures [[AR]]</span></a>
+      <a class="orbit-card" href="/experience/"><span class="orbit-card-icon" aria-hidden="true">03</span><h3>Experience that connects</h3><p>The businesses, brands, and industries behind the work.</p><span class="orbit-card-link">View experience [[AR]]</span></a>
+      <a class="orbit-card" href="/speaking/"><span class="orbit-card-icon" aria-hidden="true">04</span><h3>Ideas &amp; conversations</h3><p>Podcasts, speaking, and perspectives on building businesses.</p><span class="orbit-card-link">Listen &amp; explore [[AR]]</span></a>
+    </div>
   </div>
 </section>
-<p class="hero-next wrap"><a class="portfolio-alt" href="#work">Explore my work. [[AR]]</a></p>
+<script src="/hero.js" defer></script>
 '''+credibility_section()+'''
 <section class="wrap portfolio-work" id="work" aria-labelledby="work-title">
   <div class="portfolio-section-head"><p class="eyebrow">02 / Selected work</p><h2 id="work-title">Three growth problems.<br>Three different <em>answers</em>.</h2><a class="portfolio-alt" href="/experience/">Full experience [[AR]]</a></div>
