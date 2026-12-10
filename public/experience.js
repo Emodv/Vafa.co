@@ -8,7 +8,10 @@
   let openedByFilter = false;
   let settingFullList = false;
   fullList?.addEventListener('toggle', () => { if (!settingFullList) openedByFilter = false; });
-  let filter = 'All';
+  const params = new URLSearchParams(window.location.search);
+  let filter = buttons.some(button => button.dataset.filter === params.get('industry')) ? params.get('industry') : 'All';
+  search.value = params.get('brand') || '';
+  buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === filter)));
   function update() {
     const query = search.value.trim().toLowerCase();
     const active = filter !== 'All' || query !== '';
@@ -31,6 +34,7 @@
     buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
     update();
   }));
+  update();
   search.addEventListener('input', update);
   document.getElementById('print-experience').addEventListener('click', () => window.print());
   let openStates;

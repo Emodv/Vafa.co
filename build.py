@@ -25,6 +25,24 @@ def article_schema(headline,path):
  return {"@context":"https://schema.org","@type":"Article","headline":headline,"author":{"@type":"Person","name":"Emod Vafa","url":"https://vafa.co/"},"datePublished":"2026-11-27","mainEntityOfPage":"https://vafa.co"+path}
 def rows():
  return ''.join('<a class="venture" href="/ventures/'+v['slug']+'/"><span class="ordinal">0'+str(i+1)+'</span><div><p class="eyebrow">'+v['category']+'</p><h3>'+v['name']+'</h3><p>'+v['text']+'</p>'+('<p class="venture-result">'+v['result']+'</p>' if v.get('result') else '')+'</div><span class="venture-meta">'+v['role']+'<br><small>'+v['status']+'</small></span><span class="arrow" aria-hidden="true">[[AR]]</span></a>' for i,v in enumerate(ventures))
+def credibility_section():
+ from urllib.parse import quote
+ icons={
+ 'Legal':'<path d="M12 3v18M5 21h14M4 6h16M5 6l-3 8h6L5 6Zm14 0-3 8h6l-3-8Z"/>',
+ 'Automotive':'<path d="m5 8 2-4h10l2 4M3 9h18v9H3zM6 18v3M18 18v3M6 13h2M16 13h2"/>',
+ 'Real Estate':'<path d="M3 21h18M5 21V8h7v13M12 21V3h7v18M8 11v1M8 15v1M15 7v1M15 11v1M15 15v1"/>',
+ 'Technology':'<rect x="3" y="3" width="18" height="13" rx="2"/><path d="M12 16v5M8 21h8"/>',
+ 'Finance':'<path d="m3 8 9-5 9 5H3ZM4 21h16M6 11v7M12 11v7M18 11v7"/>',
+ 'Commerce':'<rect x="4" y="7" width="16" height="14" rx="2"/><path d="M8 7V6a4 4 0 0 1 8 0v1"/>'}
+ tiles=''.join('<a class="industry-tile" href="/experience/?industry='+quote(n)+'#collection-title"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+i+'</svg><span>'+n+'</span></a>' for n,i in icons.items())
+ names=['VerticalScope','SearchKings','Search Engine People (SEP)','eDealer','Subaru Canada','Diamond & Diamond','Pfaff Auto Group','Royal LePage']
+ brands=[]
+ for name in names:
+  e=next((e for e in experience if e['name']==name),None)
+  if not e: continue
+  face=('<img src="'+html.escape(e['logo'])+'" alt="'+html.escape(name)+'" width="160" height="48" loading="lazy">' if e.get('logo') else '<span class="brand-wordmark">'+html.escape(name)+'</span>')
+  brands.append('<a class="credibility-brand" href="/experience/?brand='+quote(name)+'#collection-title" aria-label="Explore my experience with '+html.escape(name)+'">'+face+'</a>')
+ return '<section class="wrap credibility" aria-labelledby="credibility-title"><div class="credibility-heading"><p class="eyebrow">Across industries</p><h2 id="credibility-title">Different industries.<br>The same focus on <em>growth</em>.</h2><p>Experience across career roles, agency accounts, and client engagements.</p></div><div class="industry-grid" aria-label="Explore experience by industry">'+tiles+'</div><div class="credibility-brands"><div class="credibility-brands-heading"><h3>Selected brands &amp; businesses</h3><a class="portfolio-alt" href="/experience/">Explore experience [[AR]]</a></div><div class="credibility-brand-grid">'+''.join(brands)+'</div><p class="credibility-note">Career roles and client work. Select a business to see the relationship and contribution.</p></div></section>'
 body='''<section class="portfolio-hero wrap" aria-labelledby="hero-title">
   <div class="portfolio-hero-main">
     <p class="hero-name">Emod Vafa</p>
@@ -33,6 +51,7 @@ body='''<section class="portfolio-hero wrap" aria-labelledby="hero-title">
   </div>
 </section>
 <p class="hero-next wrap"><a class="portfolio-alt" href="#work">Explore my work. [[AR]]</a></p>
+'''+credibility_section()+'''
 <section class="wrap portfolio-work" id="work" aria-labelledby="work-title">
   <div class="portfolio-section-head"><p class="eyebrow">02 / Selected work</p><h2 id="work-title">Three growth problems.<br>Three different <em>answers</em>.</h2><a class="portfolio-alt" href="/experience/">Full experience [[AR]]</a></div>
   <div class="spotlight" aria-label="Intercap result, before and after">
