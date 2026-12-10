@@ -46,12 +46,9 @@ def credibility_section():
 body='''<section class="orbit-hero" aria-labelledby="hero-title">
   <div class="orbit-glow" aria-hidden="true"></div>
   <div class="orbit-intro wrap">
-    <svg class="orbit-globe" viewBox="0 0 160 160" width="112" height="112" aria-hidden="true" focusable="false">
-      <defs><radialGradient id="globe-shade" cx="32%" cy="25%" r="80%"><stop stop-color="#333c48"/><stop offset=".65" stop-color="#161c24"/><stop offset="1" stop-color="#0d1118"/></radialGradient><pattern id="globe-dots" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#d5e5ed"/></pattern><clipPath id="globe-clip"><circle cx="80" cy="80" r="67"/></clipPath></defs>
-      <circle cx="80" cy="80" r="67" fill="url(#globe-shade)" stroke="#76899c" stroke-opacity=".22"/>
-      <g clip-path="url(#globe-clip)" fill="url(#globe-dots)"><path d="m20 43 17-17 27-9 12 9-4 15-12 4-8 13 4 12-11 8-8-11-10-4Zm34 35 16 8 9 17-4 15-11 23-7-13 2-19-9-16ZM85 26l17-6 24 12 17 18-7 16-20-3-10 11-14-9 1-15-12-8Zm12 45 21 3 9 19-12 28-12-7-6-19Zm29 43 17-2 9 13-15 9-14-7Z"/></g>
-      <ellipse cx="80" cy="80" rx="31" ry="67" fill="none" stroke="#b6cee1" stroke-opacity=".07"/><ellipse cx="80" cy="80" rx="67" ry="22" fill="none" stroke="#b6cee1" stroke-opacity=".07"/>
-    </svg>
+    <button class="globe-toggle" type="button" aria-label="Pause globe rotation" aria-pressed="false" title="Pause globe rotation">
+      <picture><source media="(prefers-reduced-motion: reduce)" srcset="/globe-poster.png"><img class="orbit-globe" src="/globe-turning.webp" width="112" height="112" alt="" decoding="async"></picture>
+    </button>
     <p class="orbit-name">Emod Vafa <span>Growth Executive &amp; Entrepreneur</span></p>
     <h1 id="hero-title">Intelligent systems.<br>Meaningful growth.</h1>
     <p class="orbit-deck">I build teams, businesses, and AI-powered revenue systems.</p>
