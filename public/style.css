@@ -315,12 +315,11 @@ html[data-theme="light"] .orbit-hero{color:#15232c;background:#e8edf0}html[data-
 
 .globe-toggle{display:block;margin:0 0 16px;padding:0;border:0;background:transparent;border-radius:50%;cursor:pointer;line-height:0;color:inherit}.globe-toggle .orbit-globe{margin:0;border-radius:50%;filter:none}.globe-toggle:focus-visible{outline:2px solid #b3e0f0;outline-offset:5px}.globe-toggle:disabled{cursor:default}@media(max-width:680px){.globe-toggle{margin-bottom:10px}}
 
-/* Selected clients: logo wall, grouped by industry. Logos sit on warm-alabaster cards in both themes; Granado's gets its own deep-green tile. */
+/* Selected clients: logo wall, one continuous grid. Logos sit on warm-alabaster cards in both themes; Granado's gets its own deep-green tile, .dealer its brand green, FitRated a dark tile. */
 .clients{padding:64px 0 72px;border-top:1px solid var(--line)}
 .clients>.eyebrow{color:var(--gold-text)}
 .clients h2{font:normal clamp(30px,3.5vw,46px)/1.15 Georgia,serif;margin:14px 0 6px}
-.client-group-title{font:12px/1.5 Arial,Helvetica,sans-serif;text-transform:uppercase;letter-spacing:.18em;color:var(--muted);margin:34px 0 16px}
-.client-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.client-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
 .client-card{display:flex;flex-direction:column;align-items:center;text-align:center;background:#F5F5F0;color:#20251f;border:1px solid #d6d4c8;border-radius:12px;padding:20px 16px 18px}
 .client-card:hover{border-color:var(--gold-text);text-decoration:none}
 .client-logo{height:72px;display:flex;align-items:center;justify-content:center}
@@ -329,7 +328,9 @@ html[data-theme="light"] .orbit-hero{color:#15232c;background:#e8edf0}html[data-
 .client-category{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#62665b;margin-top:5px}
 .client-card--small .client-logo img{max-width:min(140px,100%);max-height:40px}
 .client-card--dark{background:#024438;border-color:#024438;color:#F5F5F0}
-.client-card--dark .client-logo{height:160px}
-.client-card--dark .client-logo img{max-width:min(240px,100%);max-height:160px}
-.client-card--dark .client-category{color:#A6A69E}
-@media(max-width:800px){.client-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.clients{padding:44px 0 52px}.client-logo{height:60px}.client-logo img{max-height:44px}.client-card--dark .client-logo{height:120px}.client-card--dark .client-logo img{max-height:120px}}
+.client-card--green{background:#47584C;border-color:#47584C;color:#F5F5F0}
+.client-card--dark .client-logo,.client-card--green .client-logo{height:160px}
+.client-card--dark .client-logo img,.client-card--green .client-logo img{max-width:min(240px,100%);max-height:160px}
+.client-card--dark .client-category,.client-card--green .client-category{color:#A6A69E}
+@media(max-width:1100px){.client-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:800px){.client-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.clients{padding:44px 0 52px}.client-logo{height:60px}.client-logo img{max-height:44px}.client-card--dark .client-logo,.client-card--green .client-logo{height:120px}.client-card--dark .client-logo img,.client-card--green .client-logo img{max-height:120px}}
