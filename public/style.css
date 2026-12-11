@@ -159,6 +159,11 @@
 .lane-fit{color:var(--ink)!important}
 .lane .portfolio-button{margin-top:auto;align-self:flex-start}
 .lane .portfolio-alt{margin-top:16px;align-self:flex-start}
+.agency-card{margin-top:24px;border:1px solid var(--line);background:var(--surface);padding:20px 22px}
+.agency-card h4{font:20px/1.3 Georgia,'Times New Roman',serif;letter-spacing:-.02em;margin:0 0 10px}
+.agency-card p{font-size:14px;margin:0 0 10px}
+.agency-card strong{color:var(--ink);font-weight:700}
+.agency-card .portfolio-alt{margin-top:4px}
 @media(max-width:900px){.lanes{grid-template-columns:1fr;gap:25px}}
 .fit-first-call{display:grid;grid-template-columns:repeat(2,1fr);gap:32px;margin-top:55px;border-top:1px solid var(--line);padding-top:30px}
 .fit-first-call h3{font-size:24px;margin-bottom:12px}
