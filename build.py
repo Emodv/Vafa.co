@@ -43,6 +43,27 @@ def credibility_section():
   face=('<img src="'+html.escape(e['logo'])+'" alt="'+html.escape(name)+'" width="160" height="48" loading="lazy">' if e.get('logo') else '<span class="brand-wordmark">'+html.escape(name)+'</span>')
   brands.append('<a class="credibility-brand" href="/experience/?brand='+quote(name)+'#collection-title" aria-label="Explore my experience with '+html.escape(name)+'">'+face+'</a>')
  return '<section class="wrap credibility" aria-labelledby="credibility-title"><div class="credibility-heading"><p class="eyebrow">Across industries</p><h2 id="credibility-title">Different industries.<br>The same focus on <em>growth</em>.</h2><p>Experience across career roles, agency accounts, and client engagements.</p></div><div class="industry-grid" aria-label="Explore experience by industry">'+tiles+'</div><div class="credibility-brands"><div class="credibility-brands-heading"><h3>Selected brands &amp; businesses</h3><a class="portfolio-alt" href="/experience/">Explore experience [[AR]]</a></div><div class="credibility-brand-grid">'+''.join(brands)+'</div><p class="credibility-note">Career roles and client work. Select a business to see the relationship and contribution.</p></div></section>'
+CLIENT_GROUPS=[
+ ('Legal',[('Diamond & Diamond Lawyers','diamond-and-diamond.jpg','https://diamondlaw.ca/',''),('Preszler Injury Lawyers','preszler.jpg','https://preszlerlaw.com/','')]),
+ ('Real Estate',[('IN8 Developments','in8-developments.jpg','https://in8developments.ca/',''),('NOBU Residences','nobu-residences.jpg','https://noburesidences.ca/',''),('Sugar Wharf Condominiums','sugar-wharf.jpg','https://www.menkes.com/condominium-living/projects/sugar-wharf','')]),
+ ('Finance',[('Toronto Bitcoin Center','toronto-bitcoin-center.jpg','https://torontobitcoincenter.com/',''),('Toronto Gold Bullion Inc.','toronto-gold-bullion.jpg','https://torontogoldbullion.com/','small'),('WFCU','wfcu.jpg','https://wfcu.ca/','')]),
+ ('Commerce',[('416-Flowers.com','416-flowers.jpg','https://www.416-flowers.com/',''),('RedFlagDeals','redflagdeals.jpg','https://redflagdeals.com/',''),('VEGAIN','vegain.jpg','https://www.vegain.com/','')]),
+ ('Automotive',[('AutoGuide','autoguide.jpg','https://www.autoguide.com/','')]),
+ ('Restaurant',[("Granado's",'granados.jpg','https://granados.ca/','dark')]),
+ ('Cybersecurity',[('Intuitus','intuitus.jpg','https://intuituscyber.com/','')]),
+ ('Healthcare',[('RateMDs','ratemds.jpg','https://ratemds.com/','')]),
+ ('Technology',[('Fixya','fixya.jpg','https://www.fixya.com/','')]),
+]
+def clients_section():
+ out=['<section class="wrap clients" aria-labelledby="clients-title"><p class="eyebrow">Selected clients</p><h2 id="clients-title">Businesses I have worked with.</h2>']
+ for cat,items in CLIENT_GROUPS:
+  out.append('<div class="client-group"><h3 class="client-group-title">'+cat+'</h3><div class="client-grid">')
+  for name,f,url,mod in items:
+   cls='client-card'+(' client-card--dark' if mod=='dark' else '')+(' client-card--small' if mod=='small' else '')
+   out.append('<a class="'+cls+'" href="'+url+'" target="_blank" rel="noopener" aria-label="Visit '+html.escape(name)+' website"><span class="client-logo"><img src="/logos/'+f+'" alt="'+html.escape(name)+'" loading="lazy"></span><span class="client-name">'+html.escape(name)+'</span><span class="client-category">'+cat+'</span></a>')
+  out.append('</div></div>')
+ out.append('</section>')
+ return ''.join(out)
 body='''<section class="orbit-hero" aria-labelledby="hero-title">
   <div class="orbit-glow" aria-hidden="true"></div>
   <div class="orbit-intro wrap">
@@ -65,7 +86,7 @@ body='''<section class="orbit-hero" aria-labelledby="hero-title">
   </div>
 </section>
 <script src="/hero.js" defer></script>
-'''+credibility_section()+'''
+'''+credibility_section()+clients_section()+'''
 <section class="wrap portfolio-work" id="work" aria-labelledby="work-title">
   <div class="portfolio-section-head"><p class="eyebrow">02 / Selected work</p><h2 id="work-title">Three growth problems.<br>Three different <em>answers</em>.</h2><a class="portfolio-alt" href="/experience/">Full experience [[AR]]</a></div>
   <div class="spotlight" aria-label="Intercap result, before and after">
