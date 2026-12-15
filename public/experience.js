@@ -23,11 +23,15 @@
     }
     let visible = 0;
     cards.forEach(card => {
-      card.hidden = (filter !== 'All' && card.dataset.industry !== filter) || !(card.innerHTML + ' ' + card.textContent).toLowerCase().includes(query);
+      card.hidden = (filter !== 'All' && card.dataset.industry !== filter) || !card.textContent.toLowerCase().includes(query);
       if (!card.hidden) visible++;
     });
     count.textContent = `${visible} selected ${visible === 1 ? 'profile' : 'profiles'}`;
     empty.hidden = visible !== 0;
+    document.querySelectorAll('.tier-heading').forEach(heading => {
+      const grid = heading.nextElementSibling;
+      heading.hidden = Boolean(grid && ![...grid.querySelectorAll('.brand-card')].some(card => !card.hidden));
+    });
   }
   buttons.forEach(button => button.addEventListener('click', () => {
     filter = button.dataset.filter;

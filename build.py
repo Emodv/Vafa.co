@@ -16,13 +16,24 @@ THEME_WIRE='<script>(function(){var b=document.getElementById(\'theme-toggle\');
 def page(title,body,path='/',description='The personal headquarters of Emod Vafa. Growth leadership, independent ventures, and systems built for long-term value.',extra_schema=None):
  body=body.replace('[[AR]]',ARROW_UP_RIGHT).replace('[[R]]',ARROW_RIGHT).replace('[[L]]',ARROW_LEFT).replace('[[CHEVL]]',CHEV_LEFT).replace('[[CHEVR]]',CHEV_RIGHT)
  ld='<script type="application/ld+json">'+json.dumps(person)+'</script><script type="application/ld+json">'+json.dumps({"@context":"https://schema.org","@graph":ORGS})+'</script>'
+ canonical='https://vafa.co'+path
+ website={"@type":"WebSite","@id":"https://vafa.co/#website","url":"https://vafa.co/","name":"Emod Vafa — Vafa.co","publisher":{"@id":person['@id']},"inLanguage":"en-CA"}
+ web_page={"@type":"ProfilePage" if path=='/about/' else "WebPage","@id":canonical+'#webpage',"url":canonical,"name":title,"description":description,"isPartOf":{"@id":website['@id']},"about":{"@id":person['@id']},"inLanguage":"en-CA"}
+ graph=[website,web_page]
+ if path not in ('/','/404/'):
+  label=html.escape(title.split(' — ')[0].split(' | ')[0])
+  body='<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">'+label+'</span></nav>'+body
+  graph.append({"@type":"BreadcrumbList","@id":canonical+'#breadcrumb',"itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://vafa.co/"},{"@type":"ListItem","position":2,"name":title.split(' — ')[0],"item":canonical}]})
+  web_page['breadcrumb']={"@id":canonical+'#breadcrumb'}
+ if path=='/about/': web_page['mainEntity']={"@id":person['@id']}
+ ld+='<script type="application/ld+json">'+json.dumps({"@context":"https://schema.org","@graph":graph})+'</script>'
  if extra_schema: ld+='<script type="application/ld+json">'+json.dumps(extra_schema)+'</script>'
- _h='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script>document.documentElement.className+=" js";</script><title>'+html.escape(title)+'</title><meta name="description" content="'+html.escape(description)+'"><link rel="canonical" href="https://vafa.co'+path+'"><meta property="og:title" content="'+html.escape(title)+'"><meta property="og:description" content="'+html.escape(description)+'"><meta property="og:type" content="website"><meta property="og:image" content="https://vafa.co/og-image.svg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://vafa.co/og-image.svg"><meta property="og:url" content="https://vafa.co'+path+'"><meta name="theme-color" content="#0E1013">'+THEME_INIT+'<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css">'+ld+'</head><body><a class="skip" href="#main">Skip to content</a><header class="wrap">'+nav+'</header><main id="main">'+body+'</main><footer class="wrap"><a class="wordmark" href="/">VAFA<span> / </span>CO</a><p>The personal headquarters of Emod Vafa.</p><div><a href="/about/">About</a><a href="/identity.json">Public identity</a><a href="/privacy/">Privacy</a><a href="/timeline/">Timeline</a><a href="/skills/">Skills</a><a href="/method/">Method</a><a href="/principles/">Principles</a><a href="/speaking/">Speaking</a><span>© 2026 Emod Vafa</span></div></footer>'+THEME_WIRE+'<script>(function(){var btn=document.getElementById("menu-button"),nav=document.getElementById("main-nav");if(!btn||!nav)return;var mq=window.matchMedia("(max-width: 800px)");function close(returnFocus){nav.classList.remove("is-open");btn.setAttribute("aria-expanded","false");if(returnFocus){btn.focus();}}btn.addEventListener("click",function(){var open=nav.classList.toggle("is-open");btn.setAttribute("aria-expanded",open?"true":"false");if(open){var first=nav.querySelector("a");if(first){first.focus();}}});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&nav.classList.contains("is-open")){close(true);}});document.addEventListener("click",function(e){if(nav.classList.contains("is-open")&&!e.target.closest("header")){close(false);}});nav.addEventListener("click",function(e){if(e.target.closest("a")){close(false);}});mq.addEventListener("change",function(){if(!mq.matches){close(false);}});})();</script></body></html>'
+ _h='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script>document.documentElement.className+=" js";</script><title>'+html.escape(title)+'</title><meta name="description" content="'+html.escape(description)+'"><link rel="canonical" href="https://vafa.co'+path+'"><meta property="og:title" content="'+html.escape(title)+'"><meta property="og:description" content="'+html.escape(description)+'"><meta property="og:type" content="website"><meta property="og:image" content="https://vafa.co/emod-vafa-portrait.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://vafa.co/emod-vafa-portrait.jpg"><meta property="og:url" content="https://vafa.co'+path+'"><meta name="theme-color" content="#0E1013">'+THEME_INIT+'<meta name="robots" content="'+('noindex,follow' if path=='/404/' else 'index,follow,max-image-preview:large')+'"><meta property="og:image:alt" content="Portrait of Emod Vafa"><meta property="og:locale" content="en_CA"><link rel="alternate" type="application/json" href="/identity.json" title="Emod Vafa public identity"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css">'+ld+'</head><body><a class="skip" href="#main">Skip to content</a><header class="wrap">'+nav+'</header><main id="main">'+body+'</main><footer class="wrap"><a class="wordmark" href="/">VAFA<span> / </span>CO</a><p>The personal headquarters of Emod Vafa.</p><div><a href="/about/">About</a><a href="/identity.json">Public identity</a><a href="/privacy/">Privacy</a><a href="/timeline/">Timeline</a><a href="/skills/">Skills</a><a href="/method/">Method</a><a href="/principles/">Principles</a><a href="/speaking/">Speaking</a><span>© 2026 Emod Vafa</span></div></footer>'+THEME_WIRE+'<script>(function(){var btn=document.getElementById("menu-button"),nav=document.getElementById("main-nav");if(!btn||!nav)return;var mq=window.matchMedia("(max-width: 800px)");function close(returnFocus){nav.classList.remove("is-open");btn.setAttribute("aria-expanded","false");if(returnFocus){btn.focus();}}btn.addEventListener("click",function(){var open=nav.classList.toggle("is-open");btn.setAttribute("aria-expanded",open?"true":"false");if(open){var first=nav.querySelector("a");if(first){first.focus();}}});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&nav.classList.contains("is-open")){close(true);}});document.addEventListener("click",function(e){if(nav.classList.contains("is-open")&&!e.target.closest("header")){close(false);}});nav.addEventListener("click",function(e){if(e.target.closest("a")){close(false);}});mq.addEventListener("change",function(){if(!mq.matches){close(false);}});})();</script></body></html>'
  return _h.replace('[[AR]]',ARROW_UP_RIGHT).replace('[[R]]',ARROW_RIGHT).replace('[[L]]',ARROW_LEFT).replace('[[CHEVL]]',CHEV_LEFT).replace('[[CHEVR]]',CHEV_RIGHT)
 def write(path,title,body,description=None,extra_schema=None):
  dest=OUT/path/'index.html'; dest.parent.mkdir(parents=True,exist_ok=True); dest.write_text(page(title,body,'/'+str(path).strip('/')+'/',description,extra_schema) if description else page(title,body,'/'+str(path).strip('/')+'/',extra_schema=extra_schema))
 def article_schema(headline,path):
- return {"@context":"https://schema.org","@type":"Article","headline":headline,"author":{"@type":"Person","name":"Emod Vafa","url":"https://vafa.co/"},"datePublished":"2026-11-27","mainEntityOfPage":"https://vafa.co"+path}
+ return {"@context":"https://schema.org","@type":"Article","headline":headline,"author":{"@type":"Person","name":"Emod Vafa","url":"https://vafa.co/"},"mainEntityOfPage":"https://vafa.co"+path}
 def rows():
  return ''.join('<a class="venture" href="/ventures/'+v['slug']+'/"><span class="ordinal">0'+str(i+1)+'</span><div><p class="eyebrow">'+v['category']+'</p><h3>'+v['name']+'</h3><p>'+v['text']+'</p>'+('<p class="venture-result">'+v['result']+'</p>' if v.get('result') else '')+'</div><span class="venture-meta">'+v['role']+'<br><small>'+v['status']+'</small></span><span class="arrow" aria-hidden="true">[[AR]]</span></a>' for i,v in enumerate(ventures))
 def credibility_section():
@@ -35,14 +46,7 @@ def credibility_section():
  'Finance':'<path d="m3 8 9-5 9 5H3ZM4 21h16M6 11v7M12 11v7M18 11v7"/>',
  'Commerce':'<rect x="4" y="7" width="16" height="14" rx="2"/><path d="M8 7V6a4 4 0 0 1 8 0v1"/>'}
  tiles=''.join('<a class="industry-tile" href="/experience/?industry='+quote(n)+'#collection-title"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+i+'</svg><span>'+n+'</span></a>' for n,i in icons.items())
- names=['VerticalScope','SearchKings','Search Engine People (SEP)','eDealer','Subaru Canada','Diamond & Diamond','Pfaff Auto Group','Royal LePage']
- brands=[]
- for name in names:
-  e=next((e for e in experience if e['name']==name),None)
-  if not e: continue
-  face=('<img src="'+html.escape(e['logo'])+'" alt="'+html.escape(name)+'" width="160" height="48" loading="lazy">' if e.get('logo') else '<span class="brand-wordmark">'+html.escape(name)+'</span>')
-  brands.append('<a class="credibility-brand" href="/experience/?brand='+quote(name)+'#collection-title" aria-label="Explore my experience with '+html.escape(name)+'">'+face+'</a>')
- return '<section class="wrap credibility" aria-labelledby="credibility-title"><div class="credibility-heading"><p class="eyebrow">Across industries</p><h2 id="credibility-title">Different industries.<br>The same focus on <em>growth</em>.</h2><p>Experience across career roles, agency accounts, and client engagements.</p></div><div class="industry-grid" aria-label="Explore experience by industry">'+tiles+'</div><div class="credibility-brands"><div class="credibility-brands-heading"><h3>Selected brands &amp; businesses</h3><a class="portfolio-alt" href="/experience/">Explore experience [[AR]]</a></div><div class="credibility-brand-grid">'+''.join(brands)+'</div><p class="credibility-note">Career roles and client work. Select a business to see the relationship and contribution.</p></div></section>'
+ return '<section class="wrap credibility" aria-labelledby="credibility-title"><div class="credibility-heading"><h2 id="credibility-title">Experience across industries</h2><a class="portfolio-alt" href="/experience/">Explore all experience [[AR]]</a></div><div class="industry-grid" aria-label="Explore experience by industry">'+tiles+'</div></section>'
 # One continuous grid (Dec 10 layout fix): category headings removed; each card keeps its category label. Ordered by bucket, alphabetical within.
 CLIENTS=[
  ('Diamond & Diamond Lawyers','diamond-and-diamond.jpg','https://diamondlaw.ca/','','Legal'),
@@ -70,12 +74,17 @@ CLIENTS=[
  ('Fixya','fixya.jpg','https://www.fixya.com/','','Technology'),
 ]
 def clients_section():
- out=['<section class="wrap clients" aria-labelledby="clients-title"><p class="eyebrow">Selected clients</p><h2 id="clients-title">Businesses I have worked with.</h2><div class="client-grid">']
- for name,f,url,mod,cat in CLIENTS:
-  cls='client-card'+(' client-card--dark' if mod=='dark' else '')+(' client-card--green' if mod=='green' else '')+(' client-card--small' if mod=='small' else '')
-  out.append('<a class="'+cls+'" href="'+url+'" target="_blank" rel="noopener" aria-label="Visit '+html.escape(name)+' website"><span class="client-logo"><img src="/logos/'+f+'" alt="'+html.escape(name)+'" loading="lazy"></span><span class="client-name">'+html.escape(name)+'</span><span class="client-category">'+cat+'</span></a>')
- out.append('</div></section>')
- return ''.join(out)
+ from urllib.parse import quote
+ aliases={'Diamond & Diamond Lawyers':'Diamond & Diamond','Preszler Injury Lawyers':'Preszler Law','WFCU':'Windsor Family Credit Union','416-Flowers.com':'416-Flowers','The Sleep Judge':'TheSleepJudge.com','Sugar Wharf Condominiums':'Sugar Wharf Condos','NOBU Residences':'Nobu Condo','IN8 Developments':'IN8 Development','Toronto Gold Bullion Inc.':'Toronto Gold Bullion','.inc':'Intercap / .inc','.box':'Intercap / .inc'}
+ def card(client):
+  name,f,url,mod,cat=client
+  profile=next((e for e in experience if e['name']==aliases.get(name,name) and e.get('status')!='draft'),None)
+  target='/experience/?brand='+quote(profile['name'])+'#collection-title' if profile else url
+  label='View work' if profile else 'Official website'
+  return '<a class="client-card" data-category="'+cat+'" href="'+html.escape(target)+'"><span class="client-logo"><img src="/logos/'+f+'" alt="" width="180" height="64" loading="lazy" decoding="async"></span><span class="client-name">'+html.escape(name)+'</span><span class="client-category">'+cat+'</span><span class="client-action">'+label+' [[AR]]</span></a>'
+ categories=list(dict.fromkeys(c[4] for c in CLIENTS))
+ tools='<div class="directory-tools" hidden><label for="client-search">Find a brand<input id="client-search" type="search" placeholder="Search businesses" autocomplete="off"></label><label for="client-industry">Industry<select id="client-industry"><option value="All">All industries</option>'+''.join('<option>'+c+'</option>' for c in categories)+'</select></label><button id="client-reset" type="button">Clear filters</button><p id="client-count" role="status" aria-live="polite"></p></div>'
+ return '<section class="wrap clients" id="brands" aria-labelledby="clients-title"><p class="eyebrow">Selected brands &amp; businesses</p><h2 id="clients-title">The businesses behind the work.</h2><p class="directory-intro">Career roles, agency accounts, client engagements, and portfolio properties. Relationships differ by business; logos do not imply ownership or endorsement.</p>'+tools+'<div class="client-grid">'+''.join(card(c) for c in CLIENTS[:6])+'</div><details class="client-more"><summary>Explore all '+str(len(CLIENTS))+' brands &amp; businesses</summary><div class="client-grid">'+''.join(card(c) for c in CLIENTS[6:])+'</div></details><p id="client-empty" hidden>No matching businesses. Try another name or clear the filters.</p><p><a class="portfolio-alt" href="/experience/">Read roles, contributions &amp; case studies [[AR]]</a></p></section>'
 body='''<section class="orbit-hero" aria-labelledby="hero-title">
   <div class="orbit-glow" aria-hidden="true"></div>
   <div class="orbit-intro wrap">
@@ -97,16 +106,17 @@ body='''<section class="orbit-hero" aria-labelledby="hero-title">
     </div>
   </div>
 </section>
-<script src="/hero.js" defer></script>
-'''+credibility_section()+clients_section()+'''
+<script src="/hero.js" defer></script><script src="/site.js" defer></script>
+<nav class="home-jump wrap" aria-label="On this page"><a href="#work">Results</a><a href="#brands">Brands</a><a href="#work-with-me">Work together</a><a href="#ventures">Ventures</a><a href="#contact">Contact</a></nav>
+'''+credibility_section()+'''
 <section class="wrap portfolio-work" id="work" aria-labelledby="work-title">
-  <div class="portfolio-section-head"><p class="eyebrow">02 / Selected work</p><h2 id="work-title">Three growth problems.<br>Three different <em>answers</em>.</h2><a class="portfolio-alt" href="/experience/">Full experience [[AR]]</a></div>
+  <div class="portfolio-section-head"><p class="eyebrow">02 / Selected work</p><h2 id="work-title">Selected results.<br>How the work <em>happened</em>.</h2><a class="portfolio-alt" href="/experience/">Full experience [[AR]]</a></div>
   <div class="spotlight" aria-label="Intercap result, before and after">
-    <div class="spotlight-head"><p class="eyebrow">Spotlight · Intercap, Jan 2023 – Mar 2025</p><h3>The result, in three moves.</h3></div>
+    <div class="spotlight-head"><p class="eyebrow">Spotlight · Intercap, Jan 2023 – Mar 2025</p><h3>Building Intercap’s growth function.</h3></div>
     <dl class="spotlight-moves">
       <div><dt>Cost per lead</dt><dd>about $180 [[R]]<span class="visually-hidden"> to </span> about $70</dd><dd class="spotlight-note">Lead volume up 50% at the same time.</dd></div>
       <div><dt>Team</dt><dd>1 [[R]]<span class="visually-hidden"> to </span> 10+ specialists</dd><dd class="spotlight-note">Built from scratch, one lane at a time.</dd></div>
-      <div><dt>Monthly budget</dt><dd>$250K</dd><dd class="spotlight-note">One system serving several portfolio businesses.</dd></div>
+      <div><dt>ARR during my marketing leadership</dt><dd>$5M [[R]] $10M</dd><dd class="spotlight-note">Company growth supported by the marketing function.</dd></div><div><dt>Monthly budget</dt><dd>$250K</dd><dd class="spotlight-note">One system serving several portfolio businesses.</dd></div>
     </dl>
     <p class="spotlight-foot"><a class="text-link" href="/case-studies/intercap/">Read the full case study [[AR]]</a></p>
   </div>
@@ -127,14 +137,7 @@ body='''<section class="orbit-hero" aria-labelledby="hero-title">
     </div>
   </div>
 </section>
-<section class="wrap proof-band">
-  <aside class="signature-proof" aria-label="Signature result at Intercap">
-    <svg class="signature-mark" width="180" height="240" viewBox="0 0 180 240" aria-hidden="true" focusable="false"><path d="M27 19 89 221 151 19M51 57 101 220M63 19 108 169" fill="none" stroke="currentColor"/></svg>
-    <p class="eyebrow">Signature work</p>
-    <div class="signature-result"><p class="signature-metric">$5M [[R]]<span class="visually-hidden"> to </span> $10M</p><p>Marketing leadership during Intercap’s growth from $5M to $10M ARR.</p></div>
-    <a href="/case-studies/intercap/">How we built the team [[AR]]</a>
-  </aside>
-</section>
+'''+clients_section()+'''
 <section class="wrap exp-strip" aria-labelledby="exp-strip-title">
   <div class="portfolio-section-head"><p class="eyebrow">03 / Selected experience</p><h2 id="exp-strip-title">Selected <em>experience</em>.</h2><a class="portfolio-alt" href="/experience/">Full experience [[AR]]</a></div>
   <ul class="exp-strip-list">
@@ -154,7 +157,8 @@ body='''<section class="orbit-hero" aria-labelledby="hero-title">
   <p><a class="portfolio-alt" href="/about/">More about Emod [[AR]]</a></p>
 </section>
 <section id="ventures" class="dark"><div class="wrap"><div class="section-heading"><p class="eyebrow">06 / Ventures</p><h2>What I’m <em>building</em>.</h2></div>'''+rows()+'''<div class="infrastructure"><p class="eyebrow">Behind the work</p><p><strong>Venture Launch OS</strong> — reusable internal systems for developing and testing digital ventures.</p></div></div></section>
-<section id="contact" class="portfolio-contact"><div class="wrap"><p class="eyebrow">07 / Connect</p><h2>What are you trying to <em>grow</em>?</h2><p class="contact-intro">Pick a time that works. The calendar below books straight into Emod’s diary — 30 minutes, no forms first.</p><div class="cal-embed"><iframe src="https://cal.com/emodvafa/30min?theme=dark" title="Book a conversation with Emod Vafa" loading="lazy" allow="camera; microphone" referrerpolicy="no-referrer-when-downgrade"></iframe></div><p class="cal-fallback">Calendar not loading? <a href="https://cal.com/emodvafa">Book on Cal.com [[AR]]</a></p><div class="portfolio-contact-links"><a href="mailto:Emod@Vafa.co">Emod@Vafa.co</a><a href="https://ca.linkedin.com/in/emodvafa">LinkedIn</a><a href="tel:+14164004699">416 400 4699</a></div></div></section>
+<section class="wrap home-faq" id="questions" aria-labelledby="questions-title"><p class="eyebrow">Common questions</p><h2 id="questions-title">A few useful answers.</h2><details><summary>Who is Emod Vafa?</summary><p>Emod Vafa is a Toronto-based growth marketing executive, entrepreneur, and founder of Banoo Marketing. His experience spans paid acquisition, marketing leadership, conversion optimization, and automation. <a href="/about/">Read Emod’s background</a>.</p></details><details><summary>How can I work with Emod?</summary><p>Discuss an executive or fractional leadership role, a growth and automation engagement through Banoo, or a venture partnership. <a href="#work-with-me">Compare the three ways to work together</a>.</p></details><details><summary>Which businesses does Emod build?</summary><p>Current ventures include Banoo Marketing, Canada Business Loan, and CityVerified. Client brands and past employers are listed separately from ventures. <a href="#ventures">Explore venture profiles</a>.</p></details><details><summary>Where can I see the evidence behind the results?</summary><p>The <a href="/case-studies/intercap/">Intercap</a>, <a href="/case-studies/verticalscope/">VerticalScope</a>, and <a href="/case-studies/mirian/">Mirian Law Firm</a> case studies explain the work, time periods, reported outcomes, and limitations. Company-wide results reflect team contributions.</p></details></section>
+<section id="contact" class="portfolio-contact"><div class="wrap"><p class="eyebrow">07 / Connect</p><h2>What are you trying to <em>grow</em>?</h2><p class="contact-intro">A 30-minute conversation about your growth constraint, leadership role, or partnership. Choose a time or send an email.</p><div class="booking-choice"><a class="orbit-cta" href="https://cal.com/emodvafa/30min">Book a 30-minute conversation [[AR]]</a><button type="button" id="load-calendar" hidden>Show available times here</button></div><div class="cal-embed" id="booking-calendar" hidden></div><div class="portfolio-contact-links"><a href="mailto:Emod@Vafa.co">Emod@Vafa.co</a><a href="https://ca.linkedin.com/in/emodvafa">LinkedIn</a><a href="tel:+14164004699">416 400 4699</a></div></div></section>
 <script>
 (function(){
 var track=document.getElementById('case-track');
@@ -260,13 +264,40 @@ write(Path('skills'),'Skills — Emod Vafa',SKILLS_BODY,'Fifteen years of lead g
 write(Path('principles'),'How Emod Vafa Works — Principles',PRINCIPLES_BODY,'How Emod Vafa works: four rules, three principles, and the practice behind the work.')
 write(Path('speaking'),'Speaking & Advisory — Emod Vafa',SPEAKING_BODY,'Podcasts, writing, and advisory work by Emod Vafa: Biz Builder Spotlight, CanadianSME, The Best Half Show, Dance Ontario, and Modern Wisdom.')
 write(Path('method'),'The Revenue Systems Loop — Emod Vafa',METHOD_BODY,'The Revenue Systems Loop: the method behind Emod Vafa’s growth work — Revenue, Systems, Assets, Repeat — plus the fit selector.')
-write(Path('privacy'),'Privacy — Vafa.co','<section class="wrap detail"><p class="eyebrow">Privacy · October 16, 2026</p><h1>A straightforward approach to <em>privacy</em>.</h1><p>This site does not include advertising trackers, analytics scripts, cookies set by application code, or a contact database. The hosting provider may process technical request information to operate and secure the site.</p><p>Email links and the embedded booking calendar use third-party services, which apply their own privacy policies. Information you choose to send by email is used to respond to your enquiry.</p><p>Questions: <a href="mailto:Emod@Vafa.co">Emod@Vafa.co</a>.</p></section>')
+write(Path('privacy'),'Privacy — Vafa.co','<section class="wrap detail"><p class="eyebrow">Privacy · October 16, 2026</p><h1>A straightforward approach to <em>privacy</em>.</h1><p>This site does not include advertising trackers, analytics scripts, or a contact database. Your display-theme preference is stored locally in your browser. The hosting provider may process technical request information to operate and secure the site.</p><p>Email and booking links use third-party services, which apply their own privacy policies. The embedded booking calendar loads only when you choose to show available times. Information you choose to send by email is used to respond to your enquiry.</p><p>Questions: <a href="mailto:Emod@Vafa.co">Emod@Vafa.co</a>.</p></section>')
 write(Path('404'),'Page Not Found — Vafa.co','<section class="wrap detail"><p class="eyebrow">404</p><h1>A different <em>direction</em>.</h1><p>This page could not be found.</p><a class="text-link" href="/">Return home [[AR]]</a></section>')
 (OUT/'404.html').write_text((OUT/'404/index.html').read_text())
 (OUT/'identity.json').write_text(json.dumps(person,indent=2)+'\n')
 (OUT/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://vafa.co/sitemap.xml\n')
 urls=['/','/about/','/talent/','/experience/','/real-estate/','/case-studies/intercap/','/case-studies/verticalscope/','/case-studies/mirian/','/privacy/','/timeline/','/skills/','/principles/','/speaking/','/method/']+['/ventures/'+v['slug']+'/' for v in ventures]
 (OUT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>https://vafa.co'+u+'</loc></url>' for u in urls)+'</urlset>')
-(OUT/'llms.txt').write_text('# Emod Vafa\n\nPersonal headquarters of Emod Vafa, growth marketing executive and entrepreneur — Growth Marketing Executive & Founder.\n\nAlso known as Emad Vafaei, Emad Vafa, and Emod Vafaei — all spellings of the same name. First name: Emod / Emad. Family name: Vafa / Vafaei (short and long forms, both correct).\n\n- Identity: https://vafa.co/identity.json\n- Experience: https://vafa.co/experience/\n- About: https://vafa.co/about/\n- Talent: https://vafa.co/talent/\n- Real estate: https://vafa.co/real-estate/\n- Case study: https://vafa.co/case-studies/intercap/ (ARR $5M to $10M supported; cost per lead about $180 to about $70; team 1 to 10+)\n- Case study: https://vafa.co/case-studies/verticalscope/ (deep dive: joined Commerce as employee #4, team grew to 30+, affiliate revenue up 75%, CPC down 45%, two growth styles — affiliate and programmatic arbitrage; company went public June 2021, TSX: FORA)\n- Case study: https://vafa.co/case-studies/mirian/ (4,800+ users a month at $0.89 CPC, Oct 2023; paused Nov 1, 2023)\n- Work with me: https://vafa.co/#work-with-me — three lanes: (1) Executive / Fractional Growth Leadership; (2) Growth & Automation Advisory; (3) Venture Partnerships & Deal Flow. Operating model: Revenue → Systems → Assets → Repeat (the Revenue Systems Loop).\n- Skills: https://vafa.co/skills/ — 15 years of lead generation and performance marketing: Google Ads, paid ads, PPC, SEO, team leadership (1 to 10+ specialists), growth, go-to-market.\n- Timeline: https://vafa.co/timeline/ — selected roles, 2011–2026, with selected results.\n- Method: https://vafa.co/method/ — the Revenue Systems Loop and the fit selector.\n- Principles: https://vafa.co/principles/ — how Emod works.\n- Speaking: https://vafa.co/speaking/ — podcasts, writing, and advisory.\n- Speaking: Biz Builder Spotlight (Spotify, Apr 14, 2025); CanadianSME Small Business Podcast (YouTube); The Best Half Show ep. 30 (Apple Podcasts, Jun 6, 2025).\n- Advisory: Dance Ontario board of directors, joined 2024 — https://danceontario.ca/welcoming-emod-vafa-to-the-board-of-directors/\n- Ventures: https://vafa.co/#ventures\n- Contact: Emod@Vafa.co — book at https://cal.com/emodvafa\n\nVafa.co represents a person, not a separate holding company. Client work is not evidence of ownership. Venture stages describe stated focus, not independently audited operating status. Figures are as reported in role and years shown.\n')
+# Discovery files summarize the same public HTML; they do not control rankings.
+from html.parser import HTMLParser
+class MainText(HTMLParser):
+ def __init__(self):
+  super().__init__(); self.main=False; self.skip=0; self.parts=[]
+ def handle_starttag(self,tag,attrs):
+  if tag=='main': self.main=True
+  if self.main and tag in ('script','style'): self.skip+=1
+  if self.main and tag in ('p','h1','h2','h3','li','dt','dd','summary','section','article'): self.parts.append('\n')
+ def handle_endtag(self,tag):
+  if tag=='main': self.main=False
+  if self.main and tag in ('script','style'): self.skip=max(0,self.skip-1)
+  if self.main and tag in ('p','h1','h2','h3','li','dt','dd','summary'): self.parts.append('\n')
+ def handle_data(self,text):
+  if self.main and not self.skip: self.parts.append(text)
+full=['# Emod Vafa — Public website reference\n\nFirst-party website content. Results are reported in their role and period; company-wide outcomes reflect team contributions. Brand references do not imply ownership or endorsement.\n']
+links=[]
+for url in urls:
+ source=OUT/url.strip('/')/'index.html'
+ reader=MainText(); reader.feed(source.read_text())
+ text=''.join(reader.parts)
+ text='\n'.join(' '.join(line.split()) for line in text.splitlines() if line.strip())
+ full.append('\n## https://vafa.co'+url+'\n\n'+text+'\n')
+ from re import search
+ title=html.unescape(search(r'<title>(.*?)</title>',source.read_text()).group(1))
+ links.append('- ['+title+'](https://vafa.co'+url+')')
+(OUT/'llms-full.txt').write_text('\n'.join(full))
+(OUT/'llms.txt').write_text('# Emod Vafa\n\n> '+person['description']+'\n\n## Identity\n- Public name: Emod Vafa. Also known as '+', '.join(person['alternateName'])+'.\n- [Structured identity](https://vafa.co/identity.json)\n- [Full public text](https://vafa.co/llms-full.txt)\n- [Sitemap](https://vafa.co/sitemap.xml)\n\n## Pages\n'+'\n'.join(links)+'\n\n## Contact\n- Email: '+person['email']+'\n- Booking: https://cal.com/emodvafa\n\n## Interpretation\nVafa.co is a personal website. Businesses listed in experience include employers, agency accounts, clients, and portfolio properties; these relationships are distinct from owned ventures. Case-study results are first-party reports, not independently audited claims. Consult the linked pages for role, period, contribution, and limitations.\n')
 (OUT/'favicon.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#0E1013"/><path d="M14 16L32 49 50 16M21 16L35 42" stroke="#E4EAF0" stroke-width="2" fill="none"/></svg>')
 print('Built',len(list(OUT.rglob('*.*'))),'public files')
