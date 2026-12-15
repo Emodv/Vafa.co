@@ -44,8 +44,27 @@
   "worksFor": {
    "@type": "Organization",
    "name": "Banoo Marketing",
-   "url": "https://banoo.marketing/"
-  }
+   "url": "https://banoo.marketing/",
+   "@id": "https://banoo.marketing/#organization"
+  },
+  "workLocation": {
+   "@type": "Place",
+   "name": "Toronto, Ontario, Canada"
+  },
+  "affiliation": [
+   {
+    "@type": "Organization",
+    "@id": "https://cityverified.ca/#organization",
+    "name": "CityVerified",
+    "url": "https://cityverified.ca/"
+   },
+   {
+    "@type": "Organization",
+    "@id": "https://canadabusinessloan.ca/#organization",
+    "name": "Canada Business Loan",
+    "url": "https://canadabusinessloan.ca/"
+   }
+  ]
  },
  "ventures": [
   {
@@ -89,7 +108,7 @@
    "proof": [
     "Marketplace model: a financing discovery business, not a lender",
     "First funding closed November 2026: $82,537 arranged through Driven",
-    "Funding bar: businesses 12+ months old, averaging $10,000 a month over 6 months, credit 600+, minimum funding $10,000"
+    "Participating providers determine eligibility, approval, rates and terms independently."
    ],
    "badge": "Active",
    "result": "First funding Nov 2026 · $82,537 arranged via Driven"
@@ -99,22 +118,22 @@
    "name": "CityVerified",
    "category": "AI & local commerce",
    "role": "Builder",
-   "status": "In development",
+   "status": "Local discovery & service connections",
    "url": "https://cityverified.ca/",
-   "text": "Local business, legible to intelligent systems.",
-   "detail": "Developing structured business information and evidence to help AI systems discover and understand local businesses.",
-   "positioning": "Local business, legible to intelligent systems.",
+   "text": "Local business discovery and sourced information.",
+   "detail": "Helping people discover local service providers and understand the evidence behind business information. Customer requests connect with independent businesses; availability, scope and price are confirmed with the provider.",
+   "positioning": "Local business discovery and sourced information.",
    "does": [
-    "Structured, machine-readable business facts",
-    "Verification and provenance for local businesses",
-    "AI discoverability for GTA trades, expanding across Canada"
+    "Local service discovery in the GTA and Ontario",
+    "Sourced business information and evidence",
+    "Customer requests for connection with relevant independent providers"
    ],
    "proof": [
-    "59 local-business entries with verified structured facts published (November 2026)",
-    "Built for AI agents and search engines, not just human readers"
+    "Public service-discovery website focused on the GTA and Ontario",
+    "Source confidence is distinct from review ratings and workmanship guarantees"
    ],
-   "badge": "In development",
-   "result": "59 entries published · Nov 2026"
+   "badge": "Active",
+   "result": "Local service discovery · GTA & Ontario"
   }
  ],
  "experience": [

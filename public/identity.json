@@ -43,6 +43,25 @@
   "worksFor": {
     "@type": "Organization",
     "name": "Banoo Marketing",
-    "url": "https://banoo.marketing/"
-  }
+    "url": "https://banoo.marketing/",
+    "@id": "https://banoo.marketing/#organization"
+  },
+  "workLocation": {
+    "@type": "Place",
+    "name": "Toronto, Ontario, Canada"
+  },
+  "affiliation": [
+    {
+      "@type": "Organization",
+      "@id": "https://cityverified.ca/#organization",
+      "name": "CityVerified",
+      "url": "https://cityverified.ca/"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://canadabusinessloan.ca/#organization",
+      "name": "Canada Business Loan",
+      "url": "https://canadabusinessloan.ca/"
+    }
+  ]
 }

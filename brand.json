@@ -1,0 +1,82 @@
+{
+  "hero": {
+    "eyebrow": "Emod Vafa",
+    "identity": "Growth Executive · Entrepreneur · Founder",
+    "headline": [
+      "I build businesses.",
+      "I grow revenue."
+    ],
+    "support": "15+ years building marketing teams, scaling customer acquisition and developing AI-powered businesses.",
+    "statement": "Intelligent systems. Meaningful growth."
+  },
+  "experience_names": [
+    "Intercap / .inc",
+    "VerticalScope",
+    "SearchKings",
+    "Search Engine People (SEP)",
+    "eDealer",
+    "416-Flowers"
+  ],
+  "ventures": {
+    "banoo-marketing": {
+      "problem": "Good demand is lost between the ad, the website, and the follow-up.",
+      "solution": "Customer acquisition, conversion optimization, and marketing automation brought together around measurable growth.",
+      "opportunity": "A growth partner for businesses that need customers and agencies that need delivery capacity.",
+      "cta": "Explore Banoo"
+    },
+    "cityverified": {
+      "problem": "Finding a local provider is easier than knowing which business information to trust.",
+      "solution": "Local business discovery and sourced information that help people understand the evidence behind a listing.",
+      "opportunity": "Connecting customer requests with relevant local service businesses.",
+      "cta": "Explore CityVerified"
+    },
+    "canada-business-loan": {
+      "problem": "Business owners face a fragmented range of financing options.",
+      "solution": "Helping Canadian owners explore financing options and connect with participating providers.",
+      "opportunity": "A referral marketplace connecting business demand with financing providers. Not a lender.",
+      "cta": "Explore Canada Business Loan"
+    }
+  },
+  "results": [
+    {
+      "name": "Intercap",
+      "period": "Jan 2023 – Mar 2025",
+      "title": "A marketing function built to scale.",
+      "challenge": "Build an in-house marketing function for a selection of portfolio businesses.",
+      "contribution": "Led marketing, built the function, and connected acquisition to the portfolio’s commercial priorities.",
+      "outcome": "Reported cost per lead moved from about $180 to about $70, while lead volume rose 50%.",
+      "before": "~$180",
+      "after": "~$70",
+      "comparison": "Cost per lead",
+      "url": "/case-studies/intercap/",
+      "evidence": "Repository case study; first-party report. Company-wide ARR growth reflects multiple team contributions."
+    },
+    {
+      "name": "VerticalScope",
+      "period": "2018–2022",
+      "title": "More value from acquisition.",
+      "challenge": "Grow affiliate commerce while keeping acquisition costs under control.",
+      "contribution": "Worked on paid acquisition, algorithmic bidding, and programmatic traffic across consumer properties.",
+      "outcome": "Reported affiliate revenue increased 75% and cost per click fell 45%.",
+      "url": "/case-studies/verticalscope/",
+      "evidence": "Repository case study; first-party report. These figures refer to the work and period described in the full case study."
+    },
+    {
+      "name": "Mirian Law Firm",
+      "period": "2023 · Returning engagement in 2026",
+      "title": "Acquisition that survives scrutiny.",
+      "challenge": "Bring relevant traffic to a personal-injury practice in a competitive search market.",
+      "contribution": "Managed Google Ads and YouTube work, reviewed the evidence, and documented why the campaign was paused.",
+      "outcome": "The case study reports traffic and CPC. It does not claim signed cases or attributable revenue.",
+      "url": "/case-studies/mirian/",
+      "evidence": "October 2023 report as described in the repository case study; traffic is not a qualified-lead or revenue measure."
+    }
+  ],
+  "contact_purposes": [
+    "Business Growth",
+    "Executive Opportunity",
+    "Partnership",
+    "Speaking or Media",
+    "General Inquiry"
+  ]
+}
