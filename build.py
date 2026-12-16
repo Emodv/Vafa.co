@@ -52,11 +52,14 @@ def credibility_section():
 # One continuous grid (Dec 10 layout fix): category headings removed; each card keeps its category label. Ordered by bucket, alphabetical within.
 CLIENTS=[
  ('Diamond & Diamond Lawyers','diamond-and-diamond.jpg','https://diamondlaw.ca/','','Legal'),
+ ('Friedman Estate Litigation','friedman-estate-litigation.jpg','https://www.felitigation.com/','friedman','Legal'),
+ ('Heft Law','heft-law.jpg','https://heftlaw.ca/','','Legal'),
  ('Preszler Injury Lawyers','preszler.jpg','https://preszlerlaw.com/','','Legal'),
  ('IN8 Developments','in8-developments.jpg','https://in8developments.ca/','','Real Estate'),
  ('NOBU Residences','nobu-residences.jpg','https://noburesidences.ca/','','Real Estate'),
  ('Sugar Wharf Condominiums','sugar-wharf.jpg','https://www.menkes.com/condominium-living/projects/sugar-wharf','','Real Estate'),
  ('Breeze','breeze.jpg','https://www.breeze.inc/','','Finance'),
+ ('Prudent Financial','prudent-financial.jpg','https://www.prudentfinancial.net/','prudent','Finance'),
  ('Toronto Bitcoin Center','toronto-bitcoin-center.jpg','https://torontobitcoincenter.com/','','Finance'),
  ('Toronto Gold Bullion Inc.','toronto-gold-bullion.jpg','https://torontogoldbullion.com/','small','Finance'),
  ('WFCU','wfcu.jpg','https://wfcu.ca/','','Finance'),
@@ -74,6 +77,7 @@ CLIENTS=[
  ('.dealer','get-dealer.jpg','https://www.get.dealer/','green','Technology'),
  ('.inc','dot-inc.jpg','https://www.my.inc/','','Technology'),
  ('Fixya','fixya.jpg','https://www.fixya.com/','','Technology'),
+ ('Prep Academy Tutors','prep-academy-tutors.jpg','https://prepacademytutors.com/','','Education'),
 ]
 def clients_section():
  from urllib.parse import quote
@@ -83,7 +87,9 @@ def clients_section():
   profile=next((e for e in experience if e['name']==aliases.get(name,name) and e.get('status')!='draft'),None)
   target='/experience/?brand='+quote(profile['name'])+'#collection-title' if profile else url
   label='View work' if profile else 'Official website'
-  return '<a class="client-card" data-category="'+cat+'" href="'+html.escape(target)+'"><span class="client-logo"><img src="/logos/'+f+'" alt="" width="180" height="64" loading="lazy" decoding="async"></span><span class="client-name">'+html.escape(name)+'</span><span class="client-category">'+cat+'</span><span class="client-action">'+label+' [[AR]]</span></a>'
+  cls='client-card'+(' client-card--'+mod if mod in ('prudent','friedman') else '')
+  ext=' target="_blank" rel="noopener"' if name in ('Friedman Estate Litigation','Heft Law','Prudent Financial','Prep Academy Tutors') else ''
+  return '<a class="'+cls+'" data-category="'+cat+'" href="'+html.escape(target)+'"'+ext+'><span class="client-logo"><img src="/logos/'+f+'" alt="" width="180" height="64" loading="lazy" decoding="async"></span><span class="client-name">'+html.escape(name)+'</span><span class="client-category">'+cat+'</span><span class="client-action">'+label+' [[AR]]</span></a>'
  categories=list(dict.fromkeys(c[4] for c in CLIENTS))
  tools='<div class="directory-tools" hidden><label for="client-search">Find a brand<input id="client-search" type="search" placeholder="Search businesses" autocomplete="off"></label><label for="client-industry">Industry<select id="client-industry"><option value="All">All industries</option>'+''.join('<option>'+c+'</option>' for c in categories)+'</select></label><button id="client-reset" type="button">Clear filters</button><p id="client-count" role="status" aria-live="polite"></p></div>'
  return '<section class="wrap clients" id="brands" aria-labelledby="clients-title"><p class="eyebrow">Selected brands &amp; businesses</p><h2 id="clients-title">The businesses behind the work.</h2><p class="directory-intro">Career roles, agency accounts, client engagements, and portfolio properties. Relationships differ by business; logos do not imply ownership or endorsement.</p>'+tools+'<div class="client-grid">'+''.join(card(c) for c in CLIENTS[:6])+'</div><details class="client-more"><summary>Explore all '+str(len(CLIENTS))+' brands &amp; businesses</summary><div class="client-grid">'+''.join(card(c) for c in CLIENTS[6:])+'</div></details><p id="client-empty" hidden>No matching businesses. Try another name or clear the filters.</p><p><a class="portfolio-alt" href="/experience/">Read roles, contributions &amp; case studies [[AR]]</a></p></section>'
