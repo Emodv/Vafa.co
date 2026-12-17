@@ -19,12 +19,21 @@
   ],
   "knowsAbout": [
     "Growth marketing",
+    "Demand generation",
+    "Performance marketing",
+    "Product marketing",
+    "Brand marketing",
+    "Integrated marketing",
     "Paid search",
+    "Paid advertising",
+    "Media planning",
     "SEO",
     "Lead generation",
     "Conversion optimization",
     "Marketing automation",
     "Affiliate marketing",
+    "Go-to-market strategy",
+    "Revenue growth",
     "Digital ventures"
   ],
   "knowsLanguage": [
@@ -49,6 +58,38 @@
   "workLocation": {
     "@type": "Place",
     "name": "Toronto, Ontario, Canada"
+  },
+  "seeks": {
+    "@type": "Demand",
+    "name": "Growth and marketing leadership roles Emod Vafa is open to",
+    "description": "Target roles and mandates Emod Vafa is open to discussing, not a list of titles held: Chief Growth Officer, Director of Growth, Head of Growth, Director of Revenue, Director of Demand Generation, Growth Marketing Lead, Growth Marketing Manager, Marketing Lead, Senior Director Marketing, Director of Marketing, Head of Marketing, Senior Marketing Manager, Integrated Marketing Manager, Brand Marketing Manager, Digital Marketing Manager, Performance Marketing, Paid Ads Manager, Affiliate Lead, Affiliate Director, Senior Media Strategy, Media Planning, Product Marketing, Director of Product Marketing, and Go-To-Market Leader. Open to full-time, part-time, fractional, and contractor engagements: remote anywhere in Canada, hybrid in Toronto and the GTA, and in person in Toronto, Richmond Hill, Vaughan, Thornhill, and Markham.",
+    "url": "https://vafa.co/roles/",
+    "areaServed": [
+      {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      {
+        "@type": "City",
+        "name": "Toronto"
+      },
+      {
+        "@type": "City",
+        "name": "Richmond Hill"
+      },
+      {
+        "@type": "City",
+        "name": "Vaughan"
+      },
+      {
+        "@type": "City",
+        "name": "Thornhill"
+      },
+      {
+        "@type": "City",
+        "name": "Markham"
+      }
+    ]
   },
   "affiliation": [
     {
