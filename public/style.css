@@ -348,3 +348,22 @@ header nav{gap:22px}header nav a:last-child{margin-left:0}.header-cta{font-size:
 @media(max-width:680px){.availability-line a{white-space:normal}.roles-note,.role-groups article,.compensation-expectations{border-radius:18px;padding:22px}.role-groups{margin:34px 0}.compensation-expectations h2,.roles-evidence h2,.roles-faq h2{font-size:29px}}
 .pathway-grid article>a.portfolio-alt{margin-left:18px}
 @media(max-width:680px){.pathway-grid article>a.portfolio-alt{display:flex;width:fit-content;margin-left:0}}
+
+/* SEO/CRO/AEO pass Dec 17 2026 */
+.home-faq .faq-list{border-top:1px solid var(--line);margin-top:35px}
+.home-faq details{border-bottom:1px solid var(--line)}
+.home-faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:56px;padding:14px 0;font-size:18px}
+.home-faq summary::-webkit-details-marker{display:none}
+.home-faq summary::after{content:"+";font-size:22px;color:var(--gold-text);flex:none}
+.home-faq details[open] summary::after{transform:rotate(45deg)}
+.home-faq details p{color:var(--muted);max-width:820px;margin:0 0 22px}
+.faq-cta{display:flex;flex-wrap:wrap;gap:18px;align-items:center;margin-top:32px}
+.not-found-links{display:flex;flex-wrap:wrap;gap:14px 28px;margin-top:34px}
+footer>div a{display:inline-flex;align-items:center;min-height:44px}
+.contact-links a,.portfolio-contact-links a{min-height:44px}
+.brand-filters button{min-height:44px}
+.client-more summary,.additional-brands summary{min-height:44px}
+@media(max-width:680px){.faq-cta .portfolio-alt{margin-left:0}.home-faq summary{font-size:16px}}
+.subhead{font-size:26px;margin:16px 0 10px;letter-spacing:-.03em}
+.how-grid .subhead{font-size:24px}
+.timeline-list .subhead{font-size:26px;margin-bottom:10px}

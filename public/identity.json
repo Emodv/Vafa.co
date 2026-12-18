@@ -104,5 +104,29 @@
       "name": "Canada Business Loan",
       "url": "https://canadabusinessloan.ca/"
     }
-  ]
+  ],
+  "homeLocation": {
+    "@type": "Place",
+    "name": "Toronto, Ontario, Canada",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Toronto",
+      "addressRegion": "ON",
+      "addressCountry": "CA"
+    }
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "Emod@Vafa.co",
+    "contactType": "business inquiries",
+    "url": "https://cal.com/emodvafa",
+    "areaServed": "CA",
+    "availableLanguage": [
+      "English",
+      "Persian"
+    ]
+  },
+  "mainEntityOfPage": {
+    "@id": "https://vafa.co/about/#webpage"
+  }
 }
