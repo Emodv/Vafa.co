@@ -367,3 +367,5 @@ footer>div a{display:inline-flex;align-items:center;min-height:44px}
 .subhead{font-size:26px;margin:16px 0 10px;letter-spacing:-.03em}
 .how-grid .subhead{font-size:24px}
 .timeline-list .subhead{font-size:26px;margin-bottom:10px}
+
+.case-icon{width:26px;height:26px;color:var(--faint);display:inline-block;vertical-align:-4px;margin-right:14px}
