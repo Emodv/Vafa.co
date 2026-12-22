@@ -1,6 +1,6 @@
 # Emod Vafa — Public website reference
 
-Last updated: 2026-12-17. Canonical site: https://vafa.co/
+Last updated: 2026-12-19. Canonical site: https://vafa.co/
 
 ## Answer-first summary
 Emod Vafa (also Emad Vafaei, Emad Vafa, Emod Vafaei) is a Toronto-based growth marketing executive, entrepreneur, and founder of Banoo Marketing with 15+ years across customer acquisition, demand generation, performance marketing, SEO, paid media, and marketing automation. He is open to growth and marketing leadership roles (target roles, not titles held) remote anywhere in Canada, hybrid in Toronto and the GTA, and in person in Toronto, Richmond Hill, Vaughan, Thornhill, and Markham: full-time, part-time, fractional, or contractor. Businesses can grow through Banoo Marketing, hire him, or partner with him; agency white-label delivery is $750 + HST/month for up to 10 total hours including meetings and reporting. Booking: https://cal.com/emodvafa — Email: Emod@Vafa.co
@@ -303,6 +303,9 @@ The Intercap work, role, reported outcomes, and attribution.
 Case study
 Affiliate growth at VerticalScope
 Acquisition economics and the limits that shaped the work.
+Case study
+The customers you already have
+AI voice reactivation for retail. First round, December 2026.
 Operating principles
 The Revenue Systems Loop
 Revenue, Systems, Assets, Repeat.
@@ -886,7 +889,7 @@ Project work
 Real Estate · Project
 Supported project-specific inquiry capture and routed buyer leads to broker partners for follow-up.
 Real estate work in detail: Luxury Real Estate Marketing
-Case studies: Intercap · VerticalScope · Mirian Law Firm
+Case studies: Intercap · VerticalScope · Mirian Law Firm · AI voice reactivation
 More: About Emod · Talent & skills
 Additional experience in this industry is being documented. Contact Emod for relevant background
 Experience spans career roles, agency work, client engagements, and ventures. A listed brand does not imply direct employment, ownership, or endorsement. Specific relationships are stated where documented.
@@ -1115,6 +1118,43 @@ Talk about acquisition that survives intake.
 For legal marketing and high-intent paid search.
 Emod@Vafa.co
 Discuss a similar challenge LinkedIn 416 400 4699
+
+
+## https://vafa.co/case-studies/ai-voice-reactivation/
+
+Home
+/
+AI Voice Reactivation for Retail
+Selected experience
+Case study · AI voice · 2026
+The customers you already have.
+Two retail businesses. One idea. Past customers, called with care, by an AI voice built for the brand. First round only. Just getting started.
+A Toronto florist
+Past customers, anniversary first. One call per person, never more. The voice knows the occasion, the history, and when to stop talking.
+First round: five clean new orders, with no ad spend. The December list is done. January is next.
+My role
+Built and ran the voice system
+Client
+A Toronto florist, name withheld pending permission
+Dates
+December 2026, first round
+Scope
+AI voice reactivation of past customers
+A GTA fitness club
+Past members, an approved script, and a live transfer to the gym the moment someone says yes. The club hears a warm yes, not a cold lead.
+First round: five yeses in a day. Paid starts follow the callback.
+My role
+Built and ran the voice system
+Client
+A GTA fitness club, name withheld pending permission
+Dates
+December 2026, first round
+Scope
+AI voice reactivation of past members
+Where it stands
+Round one found bugs. They are fixed. The expectation is materially better conversion next month. That is an expectation, not a result. January data will say.
+A dormant customer list is an asset most businesses let sit. Called well, it orders again.
+Attribution note: client names are withheld pending permission. Figures are first-party reports from December 2026, first round only. No revenue, paid starts, or conversion rates are claimed.
 
 
 ## https://vafa.co/privacy/
