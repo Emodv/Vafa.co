@@ -20,12 +20,21 @@
   ],
   "knowsAbout": [
    "Growth marketing",
+   "Demand generation",
+   "Performance marketing",
+   "Product marketing",
+   "Brand marketing",
+   "Integrated marketing",
    "Paid search",
+   "Paid advertising",
+   "Media planning",
    "SEO",
    "Lead generation",
    "Conversion optimization",
    "Marketing automation",
    "Affiliate marketing",
+   "Go-to-market strategy",
+   "Revenue growth",
    "Digital ventures"
   ],
   "knowsLanguage": [
@@ -51,6 +60,38 @@
    "@type": "Place",
    "name": "Toronto, Ontario, Canada"
   },
+  "seeks": {
+   "@type": "Demand",
+   "name": "Growth and marketing leadership roles Emod Vafa is open to",
+   "description": "Target roles and mandates Emod Vafa is open to discussing, not a list of titles held: Chief Growth Officer, Director of Growth, Head of Growth, Director of Revenue, Director of Demand Generation, Growth Marketing Lead, Growth Marketing Manager, Marketing Lead, Senior Director Marketing, Director of Marketing, Head of Marketing, Senior Marketing Manager, Integrated Marketing Manager, Brand Marketing Manager, Digital Marketing Manager, Performance Marketing, Paid Ads Manager, Affiliate Lead, Affiliate Director, Senior Media Strategy, Media Planning, Product Marketing, Director of Product Marketing, and Go-To-Market Leader. Open to full-time, part-time, fractional, and contractor engagements: remote anywhere in Canada, hybrid in Toronto and the GTA, and in person in Toronto, Richmond Hill, Vaughan, Thornhill, and Markham.",
+   "url": "https://vafa.co/roles/",
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "Canada"
+    },
+    {
+     "@type": "City",
+     "name": "Toronto"
+    },
+    {
+     "@type": "City",
+     "name": "Richmond Hill"
+    },
+    {
+     "@type": "City",
+     "name": "Vaughan"
+    },
+    {
+     "@type": "City",
+     "name": "Thornhill"
+    },
+    {
+     "@type": "City",
+     "name": "Markham"
+    }
+   ]
+  },
   "affiliation": [
    {
     "@type": "Organization",
@@ -64,7 +105,31 @@
     "name": "Canada Business Loan",
     "url": "https://canadabusinessloan.ca/"
    }
-  ]
+  ],
+  "homeLocation": {
+   "@type": "Place",
+   "name": "Toronto, Ontario, Canada",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Toronto",
+    "addressRegion": "ON",
+    "addressCountry": "CA"
+   }
+  },
+  "contactPoint": {
+   "@type": "ContactPoint",
+   "email": "Emod@Vafa.co",
+   "contactType": "business inquiries",
+   "url": "https://cal.com/emodvafa",
+   "areaServed": "CA",
+   "availableLanguage": [
+    "English",
+    "Persian"
+   ]
+  },
+  "mainEntityOfPage": {
+   "@id": "https://vafa.co/about/#webpage"
+  }
  },
  "ventures": [
   {
@@ -76,7 +141,7 @@
    "url": "https://banoo.marketing/",
    "text": "Customer acquisition, designed as a system.",
    "detail": "Performance marketing, conversion optimization, and automation brought together around measurable business outcomes.",
-   "positioning": "Customer acquisition, designed as a system.",
+   "positioning": "Banoo Marketing is Emod Vafa’s growth and marketing automation practice: customer acquisition, performance marketing, lead generation, conversion optimization, and agency white-label delivery.",
    "does": [
     "Performance marketing across Google Ads, Meta, and YouTube",
     "Conversion optimization and landing pages",
@@ -99,7 +164,7 @@
    "url": "https://canadabusinessloan.ca/",
    "text": "A clearer path to business financing.",
    "detail": "Helping Canadian business owners explore financing options and connect with participating providers. Canada Business Loan is a financing discovery business, not a lender.",
-   "positioning": "A clearer path to business financing.",
+   "positioning": "Canada Business Loan is a Canadian business-financing referral marketplace built by Emod Vafa. It helps owners explore financing options and connect with participating providers. Not a lender.",
    "does": [
     "Business financing discovery for Canadian owners",
     "Lead qualification and routing to participating providers",
@@ -122,7 +187,7 @@
    "url": "https://cityverified.ca/",
    "text": "Local business discovery and sourced information.",
    "detail": "Helping people discover local service providers and understand the evidence behind business information. Customer requests connect with independent businesses; availability, scope and price are confirmed with the provider.",
-   "positioning": "Local business discovery and sourced information.",
+   "positioning": "CityVerified is Emod Vafa’s local business discovery venture: sourced business information that helps people understand the evidence behind a listing.",
    "does": [
     "Local service discovery in the GTA and Ontario",
     "Sourced business information and evidence",

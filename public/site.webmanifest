@@ -1,0 +1,23 @@
+{
+  "name": "Emod Vafa \u2014 Vafa.co",
+  "short_name": "Vafa.co",
+  "description": "Growth marketing executive, entrepreneur, and founder of Banoo Marketing.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0E1013",
+  "theme_color": "#0E1013",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/emod-vafa-portrait.jpg",
+      "sizes": "1122x1402",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
