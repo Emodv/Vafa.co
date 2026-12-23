@@ -9,6 +9,8 @@
   let settingFullList = false;
   fullList?.addEventListener('toggle', () => { if (!settingFullList) openedByFilter = false; });
   const params = new URLSearchParams(window.location.search);
+  const industryPage = [...document.querySelectorAll('[data-industry-page]')].find(link => link.dataset.industryPage === params.get('industry'));
+  if (industryPage) { window.location.replace(industryPage.href); return; }
   let filter = buttons.some(button => button.dataset.filter === params.get('industry')) ? params.get('industry') : 'All';
   search.value = params.get('brand') || '';
   buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === filter)));
