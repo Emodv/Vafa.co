@@ -374,12 +374,25 @@ footer>div a{display:inline-flex;align-items:center;min-height:44px}
 .auto-actions{display:flex;flex-wrap:wrap;align-items:center;gap:20px;margin-top:28px}.auto-actions a{max-width:100%;white-space:normal}
 .auto-services,.auto-career{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}.auto-services article,.auto-career article{padding:28px 0;border-top:1px solid var(--line)}
 .auto-services h3,.auto-career h3,.auto-steps h3{font-size:23px;line-height:1.3;margin:12px 0}.auto-services p,.auto-career p,.auto-steps p{line-height:1.7}
-.auto-career img{object-fit:contain;object-position:left;background:#fff;padding:8px;max-width:100%}.auto-career summary{cursor:pointer;padding:18px 0;font-weight:600;line-height:1.5}.auto-groups{padding-left:20px;line-height:1.8}.auto-groups li{padding-bottom:6px}
+.auto-career img{object-fit:contain;object-position:left;background:#fff;padding:8px;max-width:100%}.auto-career summary{cursor:pointer;padding:18px 0;font-weight:600;line-height:1.5}
 .auto-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;padding-left:24px;margin-top:32px}.auto-steps li{padding-left:4px}
-/* Reuse the homepage hero unchanged; portrait is a small identity detail. */
-.automotive-identity{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:20px;text-align:left}
-.automotive-identity>img{width:36px;height:36px;flex:0 0 36px;border-radius:50%;object-fit:cover;object-position:50% 25%}
-.automotive-hero .automotive-identity .orbit-name{margin:0}
-@media(max-width:800px){.auto-services,.auto-career,.auto-steps{grid-template-columns:1fr;gap:10px}.auto-actions{gap:20px}.auto-steps li{padding-bottom:16px}.automotive-identity{margin-bottom:14px}.automotive-identity>img{width:32px;height:32px;flex-basis:32px}}
+/* Automotive uses the homepage hero without a portrait beside the globe. */
+@media(max-width:800px){.auto-services,.auto-career,.auto-steps{grid-template-columns:1fr;gap:10px}.auto-actions{gap:20px}.auto-steps li{padding-bottom:16px}}
 
 .brand-filters a{display:inline-flex;align-items:center;text-decoration:none;min-height:44px}.brand-filters a:focus-visible{outline:2px solid var(--gold-text);outline-offset:4px}
+
+/* Native swipe gallery: no automatic motion, no carousel dependency. */
+.dealer-gallery{margin:22px 0 36px;padding-top:28px;border-top:1px solid var(--line)}
+.dealer-gallery-heading{display:flex;align-items:center;justify-content:space-between;gap:16px}.dealer-gallery-heading h3{font-size:clamp(23px,3vw,32px);line-height:1.2;margin:10px 0}.dealer-gallery-heading .eyebrow{font-size:10px;line-height:1.6}
+.dealer-gallery-intro{font-size:14px;color:var(--muted);margin:8px 0 20px}
+.dealer-gallery-controls{display:flex;gap:8px;flex-shrink:0}.dealer-gallery-controls button{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--ink);cursor:pointer}.dealer-gallery-controls button:disabled{opacity:.35;cursor:default}
+.dealer-rail{display:flex;gap:14px;list-style:none;margin:0;padding:4px 2px 18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:2px;overscroll-behavior-inline:contain;scrollbar-width:thin;scrollbar-color:var(--muted) transparent}
+.dealer-rail>li{flex:0 0 clamp(158px,43vw,210px);scroll-snap-align:start;min-width:0}.dealer-logo-card{display:flex;height:100%;flex-direction:column;color:var(--ink);text-decoration:none;padding:8px;border:1px solid var(--line);border-radius:10px;transition:border-color .15s}.dealer-logo-card:hover{border-color:var(--muted);text-decoration:none}
+.dealer-logo-plate{height:100px;background:#fff;display:flex;align-items:center;justify-content:center;padding:14px;border-radius:5px;overflow:hidden}.dealer-logo-plate img{display:block;width:100%;height:100%;object-fit:contain;max-width:240px}
+.dealer-card-name{font-size:13px;font-weight:600;line-height:1.45;margin:14px 5px 12px}.dealer-card-action{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:auto 5px 5px;color:var(--muted);font-size:11px;line-height:1.5;padding-top:6px}.dealer-gallery-footer{display:flex;justify-content:space-between;gap:16px;font-size:11px;line-height:1.6;color:var(--muted);margin-top:8px}
+@media(min-width:1024px){.dealer-rail>li{flex-basis:calc((100% - 60px)/4.5)}}
+@media(max-width:430px){.dealer-gallery-heading{align-items:end}.dealer-gallery-heading h3{font-size:24px;max-width:220px}.dealer-gallery-controls{gap:4px}.dealer-gallery-heading .eyebrow{letter-spacing:.1em}.dealer-logo-plate{height:88px;padding:12px}}
+@media(prefers-reduced-motion:reduce){.dealer-logo-card{transition:none}}
+@media print{.dealer-gallery-controls,.dealer-gallery-footer{display:none}.dealer-rail{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible}.dealer-rail>li{break-inside:avoid}}
+.dealer-rail{position:relative}
+.dealer-logo-plate-dark{background:#17191d}
