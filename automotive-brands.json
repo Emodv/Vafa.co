@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Zanchin Automotive Group",
+    "url": "https://www.zanchinauto.com/",
+    "logo": "/logos/automotive/zanchin.webp",
+    "source": "https://www.zanchinauto.com/images/Logo/group-logoresize300.webp",
+    "retrieved": "2026-12-23",
+    "bytes": 3930,
+    "dark_plate": true
+  },
+  {
+    "name": "WEINS Auto Group",
+    "url": "https://www.weinsautogroup.com/",
+    "logo": "/logos/automotive/weins.png",
+    "source": "https://d2st6ul2f3jmak.cloudfront.net/wp-content/uploads/2022/03/21140338/weins_auto_group%402x.png",
+    "retrieved": "2026-12-23",
+    "bytes": 5347,
+    "dark_plate": false
+  },
+  {
+    "name": "AWIN Group of Dealerships",
+    "url": "https://www.awin.ca/",
+    "logo": "/logos/automotive/awin.webp",
+    "source": "https://www.awin.ca/images/Logo/awin-logo-v2.webp",
+    "retrieved": "2026-12-23",
+    "bytes": 5024,
+    "dark_plate": false
+  },
+  {
+    "name": "Policaro Group",
+    "url": "https://policaro.ca/",
+    "logo": "/logos/automotive/policaro.svg",
+    "source": "https://cm2.policaro.ca/media/logos/logo.svg",
+    "retrieved": "2026-12-23",
+    "bytes": 7285,
+    "dark_plate": false
+  },
+  {
+    "name": "Roy Foss Automotive Group",
+    "url": "https://www.royfoss.com/",
+    "logo": "/logos/automotive/roy-foss.png",
+    "source": "https://static.foxdealer.com/1268/2026/10/60996e7d22efd7ae2d538334_roy-foss-logo-39445eb03b.png",
+    "retrieved": "2026-12-23",
+    "bytes": 7477,
+    "dark_plate": false
+  },
+  {
+    "name": "Rafih Auto Group",
+    "url": "https://rafihautogroup.com/",
+    "logo": "/logos/automotive/rafih.jpg",
+    "source": "https://rafihautogroup.com/wp-content/uploads/2022/06/rafih-logo-hd.jpg",
+    "retrieved": "2026-12-23",
+    "bytes": 12262,
+    "dark_plate": false
+  },
+  {
+    "name": "MacDonald Auto Group",
+    "url": "https://www.macdonaldautogroup.com/",
+    "logo": "/logos/automotive/macdonald.webp",
+    "source": "https://www.macdonaldusedcars.ca/images/Logo/MCDLOGO.webp",
+    "retrieved": "2026-12-23",
+    "bytes": 9004,
+    "dark_plate": false
+  },
+  {
+    "name": "Budds’ Group of Companies",
+    "url": "https://buddsfamily.com/",
+    "logo": "/logos/automotive/budds.png",
+    "source": "https://buddsfamily.com/wp-content/uploads/2025/09/main-logo.png",
+    "retrieved": "2026-12-23",
+    "bytes": 10732,
+    "dark_plate": false
+  },
+  {
+    "name": "Pfaff Automotive Partners",
+    "url": "https://www.pfaffauto.com/",
+    "logo": "/logos/automotive/pfaff.webp",
+    "source": "https://www.pfaffauto.com/images/Logo/PFAFF_LOGOSM.webp",
+    "retrieved": "2026-12-23",
+    "bytes": 6970,
+    "dark_plate": true
+  }
+]
