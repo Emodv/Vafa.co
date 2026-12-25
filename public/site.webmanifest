@@ -4,8 +4,8 @@
   "description": "Growth marketing executive, entrepreneur, and founder of Banoo Marketing.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0E1013",
-  "theme_color": "#0E1013",
+  "background_color": "#1B1A17",
+  "theme_color": "#1B1A17",
   "icons": [
     {
       "src": "/favicon.svg",

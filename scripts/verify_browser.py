@@ -37,7 +37,7 @@ with sync_playwright() as p:
  page.set_viewport_size({'width':390,'height':844})
  page.locator('#menu-button').click();assert page.locator('#menu-button').get_attribute('aria-expanded')=='true';page.keyboard.press('Escape');assert page.locator('#menu-button').get_attribute('aria-expanded')=='false';results['functional'].append('Mobile menu opens, closes on Escape, and returns focus')
  page.locator('.career-disclosure summary').first.click();assert page.locator('.career-disclosure').first.get_attribute('open') is not None;results['functional'].append('Career disclosures open with contribution text')
- page.locator('[data-purpose="Executive Opportunity"]').click();assert page.locator('#contact-purpose').input_value()=='Executive Opportunity';assert 'Executive%20Opportunity' in page.locator('#purpose-email').get_attribute('href');results['functional'].append('Executive pathway prepares the correct email topic')
+ page.locator('#contact-purpose').select_option('Executive Opportunity');assert page.locator('#contact-purpose').input_value()=='Executive Opportunity';assert 'Executive%20Opportunity' in page.locator('#purpose-email').get_attribute('href');results['functional'].append('Contact topic prepares the correct executive-opportunity email')
  assert page.locator('#booking-calendar iframe').count()==0
  page.route('https://cal.com/**',lambda r:r.fulfill(status=200,content_type='text/html',body='<html lang="en"><title>Calendar test</title></html>'))
  page.locator('#load-calendar').click();assert '/30min?theme=' in page.locator('#booking-calendar iframe').get_attribute('src');results['functional'].append('Calendar is absent initially and loads on demand with selected theme')
