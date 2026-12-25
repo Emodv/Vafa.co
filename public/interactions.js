@@ -1,6 +1,6 @@
 (() => {
   // One event, one optional provider. No free text, email addresses, or query strings.
-  const allowed = new Set(['work_with_me_click','experience_visit','venture_visit','growth_pathway','executive_pathway','partnership_pathway','calendar_click','calendar_open','email_click','linkedin_click','case_study_visit','insights_visit','email_copy','article_share','case_study_engagement','article_engagement','resume_print']);
+  const allowed = new Set(['work_with_me_click','experience_visit','venture_visit','growth_pathway','executive_pathway','partnership_pathway','calendar_click','calendar_open','email_click','linkedin_click','case_study_visit','insights_visit','email_copy','article_share','case_study_engagement','article_engagement','resume_print','phone_click','about_visit']);
   function track(name) {
     if (!allowed.has(name)) return;
     const payload = {event_category: 'vafa_public_site'};

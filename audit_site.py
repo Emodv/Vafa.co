@@ -69,7 +69,7 @@ if (Path('public')/(key+'.txt')).read_text().strip()!=key:issues.append(('indexn
 llms_full=Path('public/llms-full.txt').read_text()
 for salary in ('140,000','250,000','$85'):
  if salary in llms_full:issues.append(('salary in llms-full',salary))
-if not any(b.get('@type')=='FAQPage' for b in pages[Path('public/index.html')].ld):issues.append(('homepage FAQPage missing',))
+if not any(b.get('@type')=='FAQPage' for b in pages[Path('public/about/index.html')].ld):issues.append(('About FAQPage missing',))
 print('Pages checked',len(files));print('Issues',json.dumps(issues,indent=2))
 
 assert not issues, "Site audit failed"
