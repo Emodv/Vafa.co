@@ -1,0 +1,42 @@
+[
+  {
+    "file": "bodoni-italic-400.woff2",
+    "family": "Bodoni Moda",
+    "style": "italic",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/bodonimoda/v28/aFT07PxzY382XsXX63LUYJSPUqb0pL6OQqxrZLnVbvZedvJtj-V7tIaZKMN4sQ.ttf",
+    "bytes": 17764
+  },
+  {
+    "file": "bodoni-normal-400.woff2",
+    "family": "Bodoni Moda",
+    "style": "normal",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/bodonimoda/v28/aFT67PxzY382XsXX63LUYL6GYFcan6NJrKp-VPjfJMShrpsGFUt8oU7awIA.ttf",
+    "bytes": 15516
+  },
+  {
+    "file": "dm-sans-normal-400.woff2",
+    "family": "DM Sans",
+    "style": "normal",
+    "weight": "400",
+    "source": "https://fonts.gstatic.com/s/dmsans/v17/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAopxhTg.ttf",
+    "bytes": 15196
+  },
+  {
+    "file": "dm-sans-normal-500.woff2",
+    "family": "DM Sans",
+    "style": "normal",
+    "weight": "500",
+    "source": "https://fonts.gstatic.com/s/dmsans/v17/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAkJxhTg.ttf",
+    "bytes": 15408
+  },
+  {
+    "file": "dm-sans-normal-600.woff2",
+    "family": "DM Sans",
+    "style": "normal",
+    "weight": "600",
+    "source": "https://fonts.gstatic.com/s/dmsans/v17/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAfJthTg.ttf",
+    "bytes": 15104
+  }
+]
