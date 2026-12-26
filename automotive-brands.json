@@ -1,5 +1,14 @@
 [
   {
+    "name": "Pfaff Automotive Partners",
+    "url": "https://www.pfaffauto.com/",
+    "logo": "/logos/automotive/pfaff.webp",
+    "source": "https://www.pfaffauto.com/images/Logo/PFAFF_LOGOSM.webp",
+    "retrieved": "2026-12-23",
+    "bytes": 6970,
+    "dark_plate": true
+  },
+  {
     "name": "Zanchin Automotive Group",
     "url": "https://www.zanchinauto.com/",
     "logo": "/logos/automotive/zanchin.webp",
@@ -70,14 +79,5 @@
     "retrieved": "2026-12-23",
     "bytes": 10732,
     "dark_plate": false
-  },
-  {
-    "name": "Pfaff Automotive Partners",
-    "url": "https://www.pfaffauto.com/",
-    "logo": "/logos/automotive/pfaff.webp",
-    "source": "https://www.pfaffauto.com/images/Logo/PFAFF_LOGOSM.webp",
-    "retrieved": "2026-12-23",
-    "bytes": 6970,
-    "dark_plate": true
   }
 ]
