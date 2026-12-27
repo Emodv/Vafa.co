@@ -1,714 +1,698 @@
 {
- "person": {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": "https://vafa.co/#emod",
-  "name": "Emod Vafa",
-  "alternateName": [
-   "Emad Vafaei",
-   "Emad Vafa",
-   "Emod Vafaei"
-  ],
-  "description": "Emod Vafa (also Emad Vafaei) is a Toronto-based growth marketing executive, entrepreneur, and founder of Banoo Marketing with 15+ years across customer acquisition, demand generation, performance marketing, and marketing automation.",
-  "url": "https://vafa.co/",
-  "image": "https://vafa.co/emod-vafa-portrait.jpg",
-  "email": "Emod@Vafa.co",
-  "jobTitle": "Growth Marketing Executive & Founder",
-  "sameAs": [
-   "https://ca.linkedin.com/in/emodvafa",
-   "https://github.com/Emodv",
-   "https://contra.com/emod_vafa_j4lm6uwl",
-   "https://www.youtube.com/@WhirlingDarvish",
-   "https://www.instagram.com/whirling_darvish/",
-   "https://danceontario.ca/welcoming-emod-vafa-to-the-board-of-directors/",
-   "https://creators.spotify.com/pod/profile/jonathansherman/episodes/How-Emod-Vafa-Built-a-Scalable-In-House-Marketing-Team-for-a-Venture-Capital-Firms-Portfolio-Companies-e31hnv6",
-   "https://youtu.be/Gr_fLOjoeCw",
-   "https://podcasts.apple.com/fr/podcast/mastering-ai-agents-strategic-ai-coach-with-roman/id1729260093?i=1000711886632"
-  ],
-  "knowsAbout": [
-   "Growth marketing",
-   "Demand generation",
-   "Performance marketing",
-   "Product marketing",
-   "Brand marketing",
-   "Integrated marketing",
-   "Paid search",
-   "Paid advertising",
-   "Media planning",
-   "SEO",
-   "Lead generation",
-   "Conversion optimization",
-   "Marketing automation",
-   "Affiliate marketing",
-   "Go-to-market strategy",
-   "Revenue growth",
-   "Digital ventures"
-  ],
-  "knowsLanguage": [
-   "English",
-   "Persian"
-  ],
-  "alumniOf": {
-   "@type": "EducationalOrganization",
-   "name": "Schulich School of Business, York University",
-   "description": "Honours Bachelor of Business Administration (BBA), Marketing, 2011"
-  },
-  "hasOccupation": {
-   "@type": "Occupation",
-   "name": "Founder, Banoo Marketing"
-  },
-  "worksFor": {
-   "@type": "Organization",
-   "name": "Banoo Marketing",
-   "url": "https://banoo.marketing/",
-   "@id": "https://banoo.marketing/#organization"
-  },
-  "workLocation": {
-   "@type": "Place",
-   "name": "Toronto, Ontario, Canada"
-  },
-  "seeks": {
-   "@type": "Demand",
-   "name": "Growth and marketing leadership roles Emod Vafa is open to",
-   "description": "Target roles and mandates Emod Vafa is open to discussing, not a list of titles held: Chief Growth Officer, Director of Growth, Head of Growth, Director of Revenue, Director of Demand Generation, Growth Marketing Lead, Growth Marketing Manager, Marketing Lead, Senior Director Marketing, Director of Marketing, Head of Marketing, Senior Marketing Manager, Integrated Marketing Manager, Brand Marketing Manager, Digital Marketing Manager, Performance Marketing, Paid Ads Manager, Affiliate Lead, Affiliate Director, Senior Media Strategy, Media Planning, Product Marketing, Director of Product Marketing, and Go-To-Market Leader. Open to full-time, part-time, fractional, and contractor engagements: remote anywhere in Canada, hybrid in Toronto and the GTA, and in person in Toronto, Richmond Hill, Vaughan, Thornhill, and Markham.",
-   "url": "https://vafa.co/roles/",
-   "areaServed": [
-    {
-     "@type": "Country",
-     "name": "Canada"
+  "person": {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://vafa.co/#emod",
+    "name": "Emod Vafa",
+    "alternateName": [
+      "Emad Vafaei",
+      "Emad Vafa",
+      "Emod Vafaei"
+    ],
+    "description": "Emod Vafa (also Emad Vafaei) is a Toronto-based growth marketing executive, entrepreneur, and founder of Banoo Marketing with 15+ years across customer acquisition, demand generation, performance marketing, and marketing automation.",
+    "url": "https://vafa.co/",
+    "image": "https://vafa.co/emod-vafa-portrait.jpg",
+    "email": "Emod@Vafa.co",
+    "jobTitle": "Growth Marketing Executive & Founder",
+    "sameAs": [
+      "https://ca.linkedin.com/in/emodvafa",
+      "https://github.com/Emodv",
+      "https://contra.com/emod_vafa_j4lm6uwl",
+      "https://www.youtube.com/@WhirlingDarvish",
+      "https://www.instagram.com/whirling_darvish/",
+      "https://danceontario.ca/welcoming-emod-vafa-to-the-board-of-directors/",
+      "https://creators.spotify.com/pod/profile/jonathansherman/episodes/How-Emod-Vafa-Built-a-Scalable-In-House-Marketing-Team-for-a-Venture-Capital-Firms-Portfolio-Companies-e31hnv6",
+      "https://youtu.be/Gr_fLOjoeCw",
+      "https://podcasts.apple.com/fr/podcast/mastering-ai-agents-strategic-ai-coach-with-roman/id1729260093?i=1000711886632"
+    ],
+    "knowsAbout": [
+      "Growth marketing",
+      "Demand generation",
+      "Performance marketing",
+      "Product marketing",
+      "Brand marketing",
+      "Integrated marketing",
+      "Paid search",
+      "Paid advertising",
+      "Media planning",
+      "SEO",
+      "Lead generation",
+      "Conversion optimization",
+      "Marketing automation",
+      "Affiliate marketing",
+      "Go-to-market strategy",
+      "Revenue growth",
+      "Digital ventures"
+    ],
+    "knowsLanguage": [
+      "English",
+      "Persian"
+    ],
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "York University",
+      "description": "Honours BA, 2011. Separate Business Fundamentals certificate, Schulich School of Business, 2010."
     },
-    {
-     "@type": "City",
-     "name": "Toronto"
+    "hasOccupation": {
+      "@type": "Occupation",
+      "name": "Founder, Banoo Marketing"
     },
-    {
-     "@type": "City",
-     "name": "Richmond Hill"
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Banoo Marketing",
+      "url": "https://banoo.marketing/",
+      "@id": "https://banoo.marketing/#organization"
     },
-    {
-     "@type": "City",
-     "name": "Vaughan"
+    "workLocation": {
+      "@type": "Place",
+      "name": "Toronto, Ontario, Canada"
     },
-    {
-     "@type": "City",
-     "name": "Thornhill"
+    "seeks": {
+      "@type": "Demand",
+      "name": "Growth and marketing leadership roles Emod Vafa is open to",
+      "description": "Target roles and mandates Emod Vafa is open to discussing, not a list of titles held: Chief Growth Officer, Director of Growth, Head of Growth, Director of Revenue, Director of Demand Generation, Growth Marketing Lead, Growth Marketing Manager, Marketing Lead, Senior Director Marketing, Director of Marketing, Head of Marketing, Senior Marketing Manager, Integrated Marketing Manager, Brand Marketing Manager, Digital Marketing Manager, Performance Marketing, Paid Ads Manager, Affiliate Lead, Affiliate Director, Senior Media Strategy, Media Planning, Product Marketing, Director of Product Marketing, and Go-To-Market Leader. Open to full-time, part-time, fractional, and contractor engagements: remote anywhere in Canada, hybrid in Toronto and the GTA, and in person in Toronto, Richmond Hill, Vaughan, Thornhill, and Markham.",
+      "url": "https://vafa.co/roles/",
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Canada"
+        },
+        {
+          "@type": "City",
+          "name": "Toronto"
+        },
+        {
+          "@type": "City",
+          "name": "Richmond Hill"
+        },
+        {
+          "@type": "City",
+          "name": "Vaughan"
+        },
+        {
+          "@type": "City",
+          "name": "Thornhill"
+        },
+        {
+          "@type": "City",
+          "name": "Markham"
+        }
+      ]
     },
-    {
-     "@type": "City",
-     "name": "Markham"
+    "affiliation": [
+      {
+        "@type": "Organization",
+        "@id": "https://cityverified.ca/#organization",
+        "name": "CityVerified",
+        "url": "https://cityverified.ca/"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://canadabusinessloan.ca/#organization",
+        "name": "Canada Business Loan",
+        "url": "https://canadabusinessloan.ca/"
+      }
+    ],
+    "homeLocation": {
+      "@type": "Place",
+      "name": "Toronto, Ontario, Canada",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Toronto",
+        "addressRegion": "ON",
+        "addressCountry": "CA"
+      }
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "email": "Emod@Vafa.co",
+      "contactType": "business inquiries",
+      "url": "https://cal.com/emodvafa",
+      "areaServed": "CA",
+      "availableLanguage": [
+        "English",
+        "Persian"
+      ]
+    },
+    "mainEntityOfPage": {
+      "@id": "https://vafa.co/about/#webpage"
     }
-   ]
   },
-  "affiliation": [
-   {
-    "@type": "Organization",
-    "@id": "https://cityverified.ca/#organization",
-    "name": "CityVerified",
-    "url": "https://cityverified.ca/"
-   },
-   {
-    "@type": "Organization",
-    "@id": "https://canadabusinessloan.ca/#organization",
-    "name": "Canada Business Loan",
-    "url": "https://canadabusinessloan.ca/"
-   }
+  "ventures": [
+    {
+      "slug": "banoo-marketing",
+      "name": "Banoo Marketing",
+      "category": "Growth & advisory",
+      "role": "Founder",
+      "status": "Consulting & execution",
+      "url": "https://banoo.marketing/",
+      "text": "Customer acquisition, designed as a system.",
+      "detail": "Performance marketing, conversion optimization, and automation brought together around measurable business outcomes.",
+      "positioning": "Banoo Marketing is Emod Vafa’s growth and marketing automation practice: customer acquisition, performance marketing, lead generation, conversion optimization, and agency white-label delivery.",
+      "does": [
+        "Performance marketing across Google Ads, Meta, and YouTube",
+        "Conversion optimization and landing pages",
+        "Marketing automation, CRM, and AI-assisted workflows"
+      ],
+      "proof": [
+        "Founder: Banoo Inc., a fractional CMO and marketing automation consultancy",
+        "Marketing Lead at 416-Flowers.com",
+        "Client work includes Granado's (Meta ads), Intuitus Cyber, Toronto Gold Bullion, and Mandarin Restaurants"
+      ],
+      "badge": "Active",
+      "result": "Client work: Granado's, Intuitus Cyber, Toronto Gold Bullion, Mandarin Restaurants"
+    },
+    {
+      "slug": "canada-business-loan",
+      "name": "Canada Business Loan",
+      "category": "Business financing",
+      "role": "Builder & operator",
+      "status": "Financing discovery",
+      "url": "https://canadabusinessloan.ca/",
+      "text": "A clearer path to business financing.",
+      "detail": "Helping Canadian business owners explore financing options and connect with participating providers. Canada Business Loan is a financing discovery business, not a lender.",
+      "positioning": "Canada Business Loan is a Canadian business-financing referral marketplace built by Emod Vafa. It helps owners explore financing options and connect with participating providers. Not a lender.",
+      "does": [
+        "Business financing discovery for Canadian owners",
+        "Lead qualification and routing to participating providers",
+        "Educational content and structured financing information"
+      ],
+      "proof": [
+        "Marketplace model: a financing discovery business, not a lender",
+        "First funding closed November 2026: $82,537 arranged through Driven",
+        "Participating providers determine eligibility, approval, rates and terms independently."
+      ],
+      "badge": "Active",
+      "result": "First funding Nov 2026 · $82,537 arranged via Driven"
+    },
+    {
+      "slug": "cityverified",
+      "name": "CityVerified",
+      "category": "AI & local commerce",
+      "role": "Builder",
+      "status": "Local discovery & service connections",
+      "url": "https://cityverified.ca/",
+      "text": "Local business discovery and sourced information.",
+      "detail": "Helping people discover local service providers and understand the evidence behind business information. Customer requests connect with independent businesses; availability, scope and price are confirmed with the provider.",
+      "positioning": "CityVerified is Emod Vafa’s local business discovery venture: sourced business information that helps people understand the evidence behind a listing.",
+      "does": [
+        "Local service discovery in the GTA and Ontario",
+        "Sourced business information and evidence",
+        "Customer requests for connection with relevant independent providers"
+      ],
+      "proof": [
+        "Public service-discovery website focused on the GTA and Ontario",
+        "Source confidence is distinct from review ratings and workmanship guarantees"
+      ],
+      "badge": "Active",
+      "result": "Local service discovery · GTA & Ontario"
+    }
   ],
-  "homeLocation": {
-   "@type": "Place",
-   "name": "Toronto, Ontario, Canada",
-   "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Toronto",
-    "addressRegion": "ON",
-    "addressCountry": "CA"
-   }
-  },
-  "contactPoint": {
-   "@type": "ContactPoint",
-   "email": "Emod@Vafa.co",
-   "contactType": "business inquiries",
-   "url": "https://cal.com/emodvafa",
-   "areaServed": "CA",
-   "availableLanguage": [
-    "English",
-    "Persian"
-   ]
-  },
-  "mainEntityOfPage": {
-   "@id": "https://vafa.co/about/#webpage"
-  }
- },
- "ventures": [
-  {
-   "slug": "banoo-marketing",
-   "name": "Banoo Marketing",
-   "category": "Growth & advisory",
-   "role": "Founder",
-   "status": "Consulting & execution",
-   "url": "https://banoo.marketing/",
-   "text": "Customer acquisition, designed as a system.",
-   "detail": "Performance marketing, conversion optimization, and automation brought together around measurable business outcomes.",
-   "positioning": "Banoo Marketing is Emod Vafa’s growth and marketing automation practice: customer acquisition, performance marketing, lead generation, conversion optimization, and agency white-label delivery.",
-   "does": [
-    "Performance marketing across Google Ads, Meta, and YouTube",
-    "Conversion optimization and landing pages",
-    "Marketing automation, CRM, and AI-assisted workflows"
-   ],
-   "proof": [
-    "Founder: Banoo Inc., a fractional CMO and marketing automation consultancy",
-    "Marketing Lead at 416-Flowers.com",
-    "Client work includes Granado's (Meta ads), Intuitus Cyber, Toronto Gold Bullion, and Mandarin Restaurants"
-   ],
-   "badge": "Active",
-   "result": "Client work: Granado's, Intuitus Cyber, Toronto Gold Bullion, Mandarin Restaurants"
-  },
-  {
-   "slug": "canada-business-loan",
-   "name": "Canada Business Loan",
-   "category": "Business financing",
-   "role": "Builder & operator",
-   "status": "Financing discovery",
-   "url": "https://canadabusinessloan.ca/",
-   "text": "A clearer path to business financing.",
-   "detail": "Helping Canadian business owners explore financing options and connect with participating providers. Canada Business Loan is a financing discovery business, not a lender.",
-   "positioning": "Canada Business Loan is a Canadian business-financing referral marketplace built by Emod Vafa. It helps owners explore financing options and connect with participating providers. Not a lender.",
-   "does": [
-    "Business financing discovery for Canadian owners",
-    "Lead qualification and routing to participating providers",
-    "Educational content and structured financing information"
-   ],
-   "proof": [
-    "Marketplace model: a financing discovery business, not a lender",
-    "First funding closed November 2026: $82,537 arranged through Driven",
-    "Participating providers determine eligibility, approval, rates and terms independently."
-   ],
-   "badge": "Active",
-   "result": "First funding Nov 2026 · $82,537 arranged via Driven"
-  },
-  {
-   "slug": "cityverified",
-   "name": "CityVerified",
-   "category": "AI & local commerce",
-   "role": "Builder",
-   "status": "Local discovery & service connections",
-   "url": "https://cityverified.ca/",
-   "text": "Local business discovery and sourced information.",
-   "detail": "Helping people discover local service providers and understand the evidence behind business information. Customer requests connect with independent businesses; availability, scope and price are confirmed with the provider.",
-   "positioning": "CityVerified is Emod Vafa’s local business discovery venture: sourced business information that helps people understand the evidence behind a listing.",
-   "does": [
-    "Local service discovery in the GTA and Ontario",
-    "Sourced business information and evidence",
-    "Customer requests for connection with relevant independent providers"
-   ],
-   "proof": [
-    "Public service-discovery website focused on the GTA and Ontario",
-    "Source confidence is distinct from review ratings and workmanship guarantees"
-   ],
-   "badge": "Active",
-   "result": "Local service discovery · GTA & Ontario"
-  }
- ],
- "experience": [
-  {
-   "name": "Intercap / .inc",
-   "relationship": "Career · Director of Marketing, Jan 2023 to Mar 2025",
-   "industry": "Technology",
-   "text": "Director of Marketing, Jan 2023 to Mar 2025. Supported ARR growth from $5M to $10M. Cut CPL from about $180 to about $70 while lead volume rose 50 percent. Built the marketing function from 1 to 10 plus specialists.",
-   "business": "Technology · Business / brand",
-   "kind": "Career",
-   "case_study": "/case-studies/intercap/",
-   "featured": true
-  },
-  {
-   "name": "416-Flowers",
-   "relationship": "Client engagement · Banoo Marketing",
-   "industry": "Commerce",
-   "text": "Digital marketing and customer acquisition support for floral ecommerce.",
-   "business": "Commerce · Business / brand",
-   "logo": "/logos/416-flowers.svg",
-   "logo_source": "https://www.416-flowers.com/_next/static/media/416-Flowers.0e65rsvw_x2tn.svg"
-  },
-  {
-   "name": "VerticalScope",
-   "relationship": "Employer · Senior Growth Marketing Manager, 2018–2022",
-   "industry": "Technology",
-   "kind": "Career",
-   "text": "Senior Growth Marketing Manager, 2018 to 2022. Joined the Commerce department as employee #4 and grew with it to 30+ people. Affiliate revenue up 75 percent and CPC down 45 percent across five high-traffic consumer properties. Led a Black Friday program of about $1.5M, scaling only while the roughly 3 to 1 revenue line held.",
-   "business": "Technology · Business / brand",
-   "featured": true,
-   "case_study": "/case-studies/verticalscope/"
-  },
-  {
-   "name": "SearchKings",
-   "relationship": "Employer · Agency Paid Search and Performance Leader, 2016–2018",
-   "industry": "Marketing",
-   "kind": "Career",
-   "text": "Agency Paid Search and Performance Leader, 2016 to 2018, in one combined role across SearchKings and Search Engine People. Delivered 5x plus ROAS on high-spend accounts, including personal-injury search at $50 to $200 plus CPC across 70 plus accounts.",
-   "business": "Marketing · Business / brand",
-   "logo": "/logos/searchkings.svg",
-   "logo_source": "https://cdn.searchkings.ca/img/sk-logo-d07e2f005d.svg",
-   "featured": true
-  },
-  {
-   "name": "Search Engine People (SEP)",
-   "relationship": "Employer · Agency Paid Search and Performance Leader, 2016–2018",
-   "industry": "Marketing",
-   "kind": "Career",
-   "text": "Agency Paid Search and Performance Leader, 2016 to 2018, in one combined role across SearchKings and Search Engine People. Delivered 5x plus ROAS on high-spend accounts, including personal-injury search at $50 to $200 plus CPC across 70 plus accounts.",
-   "business": "Marketing · Business / brand",
-   "logo": "/logos/search-engine-people-sep.png",
-   "logo_source": "https://www.searchenginepeople.com/wp-content/uploads/2026/01/Search-Engine-People-Logo-2026.png",
-   "featured": true
-  },
-  {
-   "name": "eDealer",
-   "relationship": "Employer · Digital Marketing Manager · 5 years",
-   "industry": "Automotive",
-   "kind": "Career",
-   "text": "Five years in automotive marketing at eDealer, managing dealership accounts, vehicle inventory advertising and digital acquisition in collaboration with dealer sales teams.",
-   "business": "Automotive · Business / brand",
-   "logo": "/logos/edealer.webp",
-   "logo_source": "https://d1zjbkx971hjzm.cloudfront.net/wp-content/uploads/2024/11/14133352/EDealer%402x.webp",
-   "featured": true
-  },
-  {
-   "name": "Heydari Hamilton Law Firm",
-   "relationship": "Client",
-   "industry": "Legal",
-   "kind": "Client",
-   "text": "Managed the firm's marketing.",
-   "business": "Legal · Business / brand",
-   "contribution_status": "Details to document"
-  },
-  {
-   "name": "Heydari Green",
-   "relationship": "Client",
-   "industry": "Legal",
-   "kind": "Client",
-   "text": "Managed the firm's marketing.",
-   "business": "Legal · Business / brand",
-   "contribution_status": "Details to document",
-   "tier": "full-list"
-  },
-  {
-   "name": "Divorce Marketing Group",
-   "relationship": "Client",
-   "industry": "Legal",
-   "kind": "Client",
-   "text": "Managed the firm's marketing.",
-   "business": "Legal · Business / brand",
-   "contribution_status": "Details to document",
-   "tier": "full-list"
-  },
-  {
-   "name": "Diamond & Diamond",
-   "relationship": "Agency account · SearchKings / Search Engine People, 2016–2018",
-   "industry": "Legal",
-   "kind": "Agency account",
-   "text": "Personal-injury search in $50 to $200 plus CPC auctions. Accountability was lead quality and acquisition cost.",
-   "business": "Legal · Business / brand",
-   "contribution_status": "Details to document",
-   "featured": true
-  },
-  {
-   "name": "Preszler Law",
-   "relationship": "Agency account · SearchKings / Search Engine People, 2016–2018",
-   "industry": "Legal",
-   "kind": "Agency account",
-   "text": "Personal-injury search in $50 to $200 plus CPC auctions. Accountability was lead quality and acquisition cost.",
-   "business": "Legal · Business / brand",
-   "contribution_status": "Details to document",
-   "featured": true
-  },
-  {
-   "name": "Fosters Law",
-   "relationship": "Client engagement · 2025 to Nov 2026",
-   "industry": "Legal",
-   "kind": "Client engagement",
-   "text": "Paid acquisition and funnel work. Score is lead quality and acquisition cost.",
-   "business": "Legal · Business / brand",
-   "contribution_status": "Details to document"
-  },
-  {
-   "name": "Mirian Law Firm",
-   "relationship": "Client · 2023, returning 2026",
-   "industry": "Legal",
-   "kind": "Client",
-   "text": "Ross Mirian's personal-injury firm in Thornhill. Google Ads and YouTube campaigns, July to October 2023. The October 2023 report showed 4,800+ users a month at a $0.89 CPC. Back in November 2026 for a PPC audit and a YouTube campaign.",
-   "business": "Legal · Business / brand",
-   "contribution_status": "Details to document",
-   "featured": true,
-   "case_study": "/case-studies/mirian/"
-  },
-  {
-   "name": "Cactus Law",
-   "relationship": "Professional experience",
-   "industry": "Legal",
-   "kind": "Professional experience",
-   "text": "Included in my record of businesses, brands, and projects worked with.",
-   "business": "Legal · Business / brand",
-   "contribution_status": "Details to document",
-   "status": "draft"
-  },
-  {
-   "name": "Lexpand",
-   "relationship": "Professional experience",
-   "industry": "Legal",
-   "kind": "Professional experience",
-   "text": "Included in my record of businesses, brands, and projects worked with.",
-   "business": "Legal · Business / brand",
-   "contribution_status": "Details to document",
-   "status": "draft"
-  },
-  {
-   "name": "Subaru Canada",
-   "relationship": "Agency account · SearchKings / Search Engine People, 2016–2018",
-   "industry": "Automotive",
-   "kind": "Agency account",
-   "text": "Inventory search for Subaru Canada, managed as part of the agency portfolio.",
-   "business": "Automotive · Business / brand",
-   "contribution_status": "Details to document"
-  },
-  {
-   "name": "Pfaff Auto Group",
-   "relationship": "Dealer account · eDealer, 2014–2016",
-   "industry": "Automotive",
-   "kind": "Dealer account",
-   "text": "Dealer account. Inventory, launch, and seasonal search inside OEM co-op rules.",
-   "business": "Automotive · Business / brand",
-   "contribution_status": "Details to document",
-   "logo": "/logos/pfaff-auto-group.webp",
-   "logo_source": "https://www.pfaffauto.com/images/Logo/PFAFF_LOGOSM.webp",
-   "logo_dark": true
-  },
-  {
-   "name": "Zanchin Auto Group",
-   "relationship": "Dealer account · eDealer, 2014–2016",
-   "industry": "Automotive",
-   "kind": "Dealer account",
-   "text": "Dealer account. Inventory, launch, and seasonal search inside OEM co-op rules.",
-   "business": "Automotive · Business / brand",
-   "contribution_status": "Details to document"
-  },
-  {
-   "name": "Policaro Auto Group",
-   "relationship": "Dealer account · eDealer, 2014–2016",
-   "industry": "Automotive",
-   "kind": "Dealer account",
-   "text": "Dealer account. Inventory, launch, and seasonal search inside OEM co-op rules.",
-   "business": "Automotive · Business / brand",
-   "contribution_status": "Details to document"
-  },
-  {
-   "name": "MacDonald Auto Group",
-   "relationship": "Dealer account · eDealer, 2014–2016",
-   "industry": "Automotive",
-   "kind": "Dealer account",
-   "text": "Dealer account. Inventory, launch, and seasonal search inside OEM co-op rules.",
-   "business": "Automotive · Business / brand",
-   "contribution_status": "Details to document"
-  },
-  {
-   "name": "Budds’ BMW & Budds’ Auto Group",
-   "relationship": "Dealer account · eDealer, 2014–2016",
-   "industry": "Automotive",
-   "kind": "Dealer account",
-   "text": "Multiple Budds dealerships, including BMW. Inventory, launch, and seasonal search inside OEM co-op rules.",
-   "business": "Automotive · Business / brand",
-   "contribution_status": "Details to document"
-  },
-  {
-   "name": "Rafih Auto Group",
-   "relationship": "Dealer account · eDealer, 2014–2016; agency account, 2016–2018",
-   "industry": "Automotive",
-   "kind": "Dealer account",
-   "text": "Dealer group managed in both eras: inventory and launch search at eDealer, then agency performance work at SearchKings and Search Engine People.",
-   "business": "Automotive · Business / brand"
-  },
-  {
-   "name": "AutoGuide",
-   "relationship": "VerticalScope property · 2 years in automotive",
-   "industry": "Automotive",
-   "kind": "VerticalScope property",
-   "text": "Two years managing AutoGuide at VerticalScope, working with automotive audiences as part of my broader VerticalScope role.",
-   "business": "Automotive · Business / brand"
-  },
-  {
-   "name": "RedFlagDeals",
-   "relationship": "VerticalScope property · 2018–2022",
-   "industry": "Technology",
-   "kind": "VerticalScope property",
-   "text": "VerticalScope property. Canada’s largest bargain-hunting community. Affiliate growth and programmatic arbitrage across a high-traffic consumer audience.",
-   "business": "Technology · Business / brand"
-  },
-  {
-   "name": "N5R",
-   "relationship": "Professional experience",
-   "industry": "Real Estate",
-   "kind": "Professional experience",
-   "text": "Included in my record of businesses, brands, and projects worked with.",
-   "business": "Real Estate · Business / brand",
-   "contribution_status": "Details to document",
-   "status": "draft"
-  },
-  {
-   "name": "Sydenham Project",
-   "relationship": "Professional experience",
-   "industry": "Real Estate",
-   "kind": "Professional experience",
-   "text": "Included in my record of businesses, brands, and projects worked with.",
-   "business": "Real Estate · Project",
-   "contribution_status": "Details to document",
-   "status": "draft"
-  },
-  {
-   "name": "aCondo.ca",
-   "relationship": "Project work · Oct–Dec 2018",
-   "industry": "Real Estate",
-   "kind": "Project work",
-   "text": "Produced and managed project-specific pages for Toronto pre-construction developments, supporting project discovery and buyer inquiries. 39 condo and townhome project pages completed between October 16 and December 6, 2018.",
-   "business": "Real Estate · Project",
-   "featured": true
-  },
-  {
-   "name": "Nobu Condo",
-   "relationship": "Professional experience",
-   "industry": "Real Estate",
-   "kind": "Professional experience",
-   "text": "Included in my record of businesses, brands, and projects worked with.",
-   "business": "Real Estate · Project",
-   "contribution_status": "Details to document",
-   "status": "draft"
-  },
-  {
-   "name": "Panda Condo",
-   "relationship": "Professional experience",
-   "industry": "Real Estate",
-   "kind": "Professional experience",
-   "text": "Included in my record of businesses, brands, and projects worked with.",
-   "business": "Real Estate · Project",
-   "contribution_status": "Details to document",
-   "status": "draft"
-  },
-  {
-   "name": "Thompson Hotel Condo",
-   "relationship": "Professional experience",
-   "industry": "Real Estate",
-   "kind": "Professional experience",
-   "text": "Included in my record of businesses, brands, and projects worked with.",
-   "business": "Real Estate · Project",
-   "contribution_status": "Details to document",
-   "status": "draft"
-  },
-  {
-   "name": "Sugar Wharf Condos",
-   "relationship": "Professional experience",
-   "industry": "Real Estate",
-   "kind": "Professional experience",
-   "text": "Included in my record of businesses, brands, and projects worked with.",
-   "business": "Real Estate · Project",
-   "contribution_status": "Details to document",
-   "status": "draft"
-  },
-  {
-   "name": "IN8 Development",
-   "relationship": "Professional experience",
-   "industry": "Real Estate",
-   "kind": "Professional experience",
-   "text": "Included in my record of businesses, brands, and projects worked with.",
-   "business": "Real Estate · Business / brand",
-   "contribution_status": "Details to document",
-   "status": "draft"
-  },
-  {
-   "name": "connect.ca",
-   "relationship": "Professional experience",
-   "industry": "Real Estate",
-   "kind": "Professional experience",
-   "text": "Included in my record of businesses, brands, and projects worked with.",
-   "business": "Real Estate · Business / brand",
-   "contribution_status": "Details to document",
-   "status": "draft"
-  },
-  {
-   "name": "The Condo Store",
-   "relationship": "Professional experience",
-   "industry": "Real Estate",
-   "kind": "Professional experience",
-   "text": "Included in my record of businesses, brands, and projects worked with.",
-   "business": "Real Estate · Project",
-   "contribution_status": "Details to document",
-   "status": "draft"
-  },
-  {
-   "name": "Royal LePage",
-   "relationship": "Professional experience",
-   "industry": "Real Estate",
-   "kind": "Professional experience",
-   "text": "Included in my record of businesses, brands, and projects worked with.",
-   "business": "Real Estate · Business / brand",
-   "contribution_status": "Details to document",
-   "logo": "/logos/royal-lepage.svg",
-   "logo_source": "https://storage.googleapis.com/www-d.royallepage.ca/media/main/svg/logos/home/rlp.caRLP-Logo-primary-E.svg",
-   "status": "draft"
-  },
-  {
-   "name": "Matrix Mortgage Global",
-   "relationship": "Agency account · SearchKings / Search Engine People, 2016–2018",
-   "industry": "Finance",
-   "kind": "Agency account",
-   "text": "Mortgage performance account in the agency portfolio.",
-   "business": "Finance · Business / brand",
-   "contribution_status": "Details to document"
-  },
-  {
-   "name": "Windsor Family Credit Union",
-   "relationship": "Client engagement · 2025 to present",
-   "industry": "Finance",
-   "kind": "Client engagement",
-   "text": "Paid acquisition and funnel work. Score is lead quality and acquisition cost.",
-   "business": "Finance · Business / brand",
-   "contribution_status": "Details to document"
-  },
-  {
-   "name": "Toronto Gold Bullion",
-   "relationship": "Professional experience",
-   "industry": "Finance",
-   "kind": "Professional experience",
-   "text": "Included in my record of businesses, brands, and projects worked with.",
-   "business": "Finance · Business / brand",
-   "contribution_status": "Details to document",
-   "status": "draft"
-  },
-  {
-   "name": "Visualping",
-   "relationship": "Professional experience",
-   "industry": "Technology",
-   "kind": "Professional experience",
-   "text": "Included in my record of businesses, brands, and projects worked with.",
-   "business": "Technology · Business / brand",
-   "contribution_status": "Details to document",
-   "status": "draft"
-  },
-  {
-   "name": "RateMDs",
-   "relationship": "VerticalScope property · 2018–2022",
-   "industry": "Technology",
-   "kind": "VerticalScope property",
-   "text": "VerticalScope property. Healthcare review platform. Affiliate and programmatic growth across a high-traffic consumer audience.",
-   "business": "Technology · Business / brand"
-  },
-  {
-   "name": "VEGAIN",
-   "relationship": "Professional experience",
-   "industry": "Commerce",
-   "kind": "Professional experience",
-   "text": "Included in my record of businesses, brands, and projects worked with.",
-   "business": "Commerce · Business / brand",
-   "contribution_status": "Details to document",
-   "status": "draft"
-  },
-  {
-   "name": "RealEstateTutoring.com",
-   "relationship": "Professional experience",
-   "industry": "Commerce",
-   "kind": "Professional experience",
-   "text": "Included in my record of businesses, brands, and projects worked with.",
-   "business": "Commerce · Business / brand",
-   "contribution_status": "Details to document",
-   "status": "draft"
-  },
-  {
-   "name": "ATA Furniture Assembly",
-   "relationship": "Professional experience",
-   "industry": "Commerce",
-   "kind": "Professional experience",
-   "text": "Included in my record of businesses, brands, and projects worked with.",
-   "business": "Commerce · Business / brand",
-   "contribution_status": "Details to document",
-   "status": "draft"
-  },
-  {
-   "name": "TreadmillReviews.net",
-   "relationship": "VerticalScope property · 2018–2022",
-   "industry": "Commerce",
-   "kind": "VerticalScope property",
-   "text": "VerticalScope property. Affiliate review site for fitness equipment — treadmills, ellipticals, exercise bikes, and rowing machines. Qualified traffic to roundup reviews, clicked out to Amazon, Walmart, Best Buy, Sole Fitness, NordicTrack, Echelon, Peloton, and Bowflex.",
-   "business": "Commerce · Business / brand"
-  },
-  {
-   "name": "FitRated",
-   "relationship": "VerticalScope property · 2018–2022",
-   "industry": "Commerce",
-   "kind": "VerticalScope property",
-   "text": "VerticalScope property. Affiliate review site for fitness equipment. Qualified traffic to roundup reviews, clicked out to retail and brand partners.",
-   "business": "Commerce · Business / brand"
-  },
-  {
-   "name": "TheSleepJudge.com",
-   "relationship": "VerticalScope property · 2018–2022",
-   "industry": "Commerce",
-   "kind": "VerticalScope property",
-   "text": "VerticalScope property. Affiliate review site for mattresses. Qualified traffic to mattress roundups, clicked out to Saatva, Avocado, Nectar, GhostBed, Helix, Nest Bedding, Casper, and DreamCloud.",
-   "business": "Commerce · Business / brand"
-  },
-  {
-   "name": "Toyota Nation",
-   "relationship": "VerticalScope property · 2018–2022",
-   "industry": "Automotive",
-   "kind": "VerticalScope property",
-   "text": "VerticalScope property. Toyota owners forum. Programmatic arbitrage: long-tail search traffic bought for pennies, monetized with programmatic ads.",
-   "business": "Automotive · Business / brand"
-  },
-  {
-   "name": "WatchUSeek",
-   "relationship": "VerticalScope property · 2018–2022",
-   "industry": "Commerce",
-   "kind": "VerticalScope property",
-   "text": "VerticalScope property. Watch collectors forum. Programmatic arbitrage: long-tail search traffic bought for pennies, monetized with programmatic ads.",
-   "business": "Commerce · Business / brand"
-  },
-  {
-   "name": "AVS Forum",
-   "relationship": "VerticalScope property · 2018–2022",
-   "industry": "Technology",
-   "kind": "VerticalScope property",
-   "text": "VerticalScope property. Home theatre and consumer electronics community. Programmatic arbitrage: long-tail search traffic bought for pennies, monetized with programmatic ads.",
-   "business": "Technology · Business / brand"
-  },
-  {
-   "name": "Bimmerfest",
-   "relationship": "VerticalScope property · 2018–2022",
-   "industry": "Automotive",
-   "kind": "VerticalScope property",
-   "text": "VerticalScope property. BMW enthusiast community. Programmatic arbitrage: long-tail search traffic bought for pennies, monetized with programmatic ads.",
-   "business": "Automotive · Business / brand"
-  },
-  {
-   "name": "Mr. Rooter",
-   "relationship": "Agency account · SearchKings / Search Engine People, 2016–2018",
-   "industry": "Home Services",
-   "kind": "Agency account",
-   "text": "Skilled-trades performance program in a 70 plus account portfolio. Accountability was lead quality, conversion, and acquisition economics.",
-   "business": "Home Services · Business / brand",
-   "contribution_status": "Details to document"
-  },
-  {
-   "name": "Sobha Dubai",
-   "relationship": "Campaign work · 2025",
-   "industry": "Real Estate",
-   "kind": "Campaign work",
-   "business": "Real Estate · Campaign",
-   "text": "Campaign planning and paid search execution for Sobha Siniya Island and Sobha Central: Google Search and Display, Meta awareness and retargeting, project-specific landing pages, forms, WhatsApp follow-up, targeting Australia, London, and India."
-  },
-  {
-   "name": "Pre-construction buyer inquiries",
-   "relationship": "Buyer inquiry routing · 2019–2021",
-   "industry": "Real Estate",
-   "kind": "Project work",
-   "business": "Real Estate · Project",
-   "text": "Supported project-specific inquiry capture and routed buyer leads to broker partners for follow-up.",
-   "tier": "full-list"
-  }
- ]
+  "experience": [
+    {
+      "name": "Intercap / .inc",
+      "relationship": "Employer · Director of Marketing",
+      "industry": "Technology",
+      "text": "Built and led 10 full-time employees. Supported .inc ARR growth from $5M to $10M over two years; led .inc marketing and .box go-to-market. Exact employment dates are being reconciled.",
+      "business": "Technology · Business / brand",
+      "kind": "Career",
+      "case_study": "/case-studies/intercap/",
+      "featured": true
+    },
+    {
+      "name": "416-Flowers",
+      "relationship": "Client engagement · Banoo Marketing",
+      "industry": "Commerce",
+      "text": "Digital marketing and customer acquisition support for floral ecommerce.",
+      "business": "Commerce · Business / brand",
+      "logo": "/logos/416-flowers.svg",
+      "logo_source": "https://www.416-flowers.com/_next/static/media/416-Flowers.0e65rsvw_x2tn.svg"
+    },
+    {
+      "name": "VerticalScope",
+      "relationship": "Employer · Growth and digital marketing",
+      "industry": "Technology",
+      "kind": "Career",
+      "text": "Early Commerce team member. Affiliate revenue increased 75% while CPC decreased 45%. The department grew to roughly 45 people during the tenure; this was a team outcome.",
+      "business": "Technology · Business / brand",
+      "featured": true,
+      "case_study": "/case-studies/verticalscope/"
+    },
+    {
+      "name": "SearchKings",
+      "relationship": "Employer · Senior Paid Media · approximately three months",
+      "industry": "Marketing",
+      "kind": "Career",
+      "text": "Separate short role before Search Engine People. Paid search for Diamond & Diamond, Mr. Rooter, Mr. Electric and Matrix Mortgage Global.",
+      "business": "Marketing · Business / brand",
+      "logo": "/logos/searchkings.svg",
+      "logo_source": "https://cdn.searchkings.ca/img/sk-logo-d07e2f005d.svg",
+      "featured": true
+    },
+    {
+      "name": "Search Engine People (SEP)",
+      "relationship": "Employer · Senior Digital Marketing Manager",
+      "industry": "Marketing",
+      "kind": "Career",
+      "text": "Managed approximately 25 accounts including Preszler Law, Subaru Canada and CBM. Built a spend-and-conversion monitoring system.",
+      "business": "Marketing · Business / brand",
+      "logo": "/logos/search-engine-people-sep.png",
+      "logo_source": "https://www.searchenginepeople.com/wp-content/uploads/2026/01/Search-Engine-People-Logo-2026.png",
+      "featured": true
+    },
+    {
+      "name": "eDealer",
+      "relationship": "Employer · Automotive digital marketing",
+      "industry": "Automotive",
+      "kind": "Career",
+      "text": "Managed paid acquisition across multiple dealer groups and rooftops using repeatable campaign systems. Exact employment dates and total rooftop count remain unresolved.",
+      "business": "Automotive · Business / brand",
+      "logo": "/logos/edealer.webp",
+      "logo_source": "https://d1zjbkx971hjzm.cloudfront.net/wp-content/uploads/2024/11/14133352/EDealer%402x.webp",
+      "featured": true
+    },
+    {
+      "name": "Heydari Hamilton Law Firm",
+      "relationship": "Employer · Heydary legal group",
+      "industry": "Legal",
+      "kind": "Client",
+      "text": "Marketing across specialist law firms, including family law, litigation, immigration, copyright and patents, plus national notary lead generation.",
+      "business": "Legal · Business / brand"
+    },
+    {
+      "name": "Heydari Green",
+      "relationship": "Client",
+      "industry": "Legal",
+      "kind": "Client",
+      "text": "Managed the firm's marketing.",
+      "business": "Legal · Business / brand",
+      "contribution_status": "Details to document",
+      "tier": "full-list"
+    },
+    {
+      "name": "Divorce Marketing Group",
+      "relationship": "Employer · Digital account / online marketing",
+      "industry": "Legal",
+      "kind": "Client",
+      "text": "Paid-search offering for roughly eight or nine family-law clients, plus social media, mobile-site optimization and client education.",
+      "business": "Legal · Business / brand",
+      "tier": "full-list"
+    },
+    {
+      "name": "Diamond & Diamond",
+      "relationship": "Agency account · SearchKings",
+      "industry": "Legal",
+      "kind": "Agency account",
+      "text": "Personal-injury paid search.",
+      "business": "Legal · Business / brand",
+      "featured": true
+    },
+    {
+      "name": "Preszler Law",
+      "relationship": "Agency account · Search Engine People",
+      "industry": "Legal",
+      "kind": "Agency account",
+      "text": "Personal-injury paid search and display remarketing.",
+      "business": "Legal · Business / brand",
+      "featured": true
+    },
+    {
+      "name": "Fosters Law",
+      "relationship": "Client engagement · 2025 to Nov 2026",
+      "industry": "Legal",
+      "kind": "Client engagement",
+      "text": "Paid acquisition and funnel work. Score is lead quality and acquisition cost.",
+      "business": "Legal · Business / brand",
+      "contribution_status": "Details to document"
+    },
+    {
+      "name": "Mirian Law Firm",
+      "relationship": "Client · 2023, returning 2026",
+      "industry": "Legal",
+      "kind": "Client",
+      "text": "Ross Mirian's personal-injury firm in Thornhill. Google Ads and YouTube campaigns, July to October 2023. The October 2023 report showed 4,800+ users a month at a $0.89 CPC. Back in November 2026 for a PPC audit and a YouTube campaign.",
+      "business": "Legal · Business / brand",
+      "contribution_status": "Details to document",
+      "featured": true,
+      "case_study": "/case-studies/mirian/"
+    },
+    {
+      "name": "Cactus Law",
+      "relationship": "Banoo client",
+      "industry": "Legal",
+      "kind": "Client",
+      "text": "Legal marketing for wills and estates.",
+      "business": "Legal · Business / brand"
+    },
+    {
+      "name": "Lexpand",
+      "relationship": "Banoo client",
+      "industry": "Legal",
+      "kind": "Client",
+      "text": "Legal marketing for real estate, wills and estates.",
+      "business": "Legal · Business / brand"
+    },
+    {
+      "name": "Subaru Canada",
+      "relationship": "Agency account · Search Engine People",
+      "industry": "Automotive",
+      "kind": "Agency account",
+      "text": "New-vehicle make-and-model campaigns driving buyers to build-and-price pages.",
+      "business": "Automotive · Business / brand"
+    },
+    {
+      "name": "Pfaff Auto Group",
+      "relationship": "Dealer account · eDealer, 2014–2016",
+      "industry": "Automotive",
+      "kind": "Dealer account",
+      "text": "Dealer account. Inventory, launch, and seasonal search inside OEM co-op rules.",
+      "business": "Automotive · Business / brand",
+      "contribution_status": "Details to document",
+      "logo": "/logos/pfaff-auto-group.webp",
+      "logo_source": "https://www.pfaffauto.com/images/Logo/PFAFF_LOGOSM.webp",
+      "logo_dark": true
+    },
+    {
+      "name": "Zanchin Auto Group",
+      "relationship": "Dealer account · eDealer, 2014–2016",
+      "industry": "Automotive",
+      "kind": "Dealer account",
+      "text": "Dealer account. Inventory, launch, and seasonal search inside OEM co-op rules.",
+      "business": "Automotive · Business / brand",
+      "contribution_status": "Details to document"
+    },
+    {
+      "name": "Policaro Auto Group",
+      "relationship": "Dealer account · eDealer, 2014–2016",
+      "industry": "Automotive",
+      "kind": "Dealer account",
+      "text": "Dealer account. Inventory, launch, and seasonal search inside OEM co-op rules.",
+      "business": "Automotive · Business / brand",
+      "contribution_status": "Details to document"
+    },
+    {
+      "name": "MacDonald Auto Group",
+      "relationship": "Dealer account · eDealer, 2014–2016",
+      "industry": "Automotive",
+      "kind": "Dealer account",
+      "text": "Dealer account. Inventory, launch, and seasonal search inside OEM co-op rules.",
+      "business": "Automotive · Business / brand",
+      "contribution_status": "Details to document"
+    },
+    {
+      "name": "Budds’ BMW & Budds’ Auto Group",
+      "relationship": "Dealer account · eDealer, 2014–2016",
+      "industry": "Automotive",
+      "kind": "Dealer account",
+      "text": "Multiple Budds dealerships, including BMW. Inventory, launch, and seasonal search inside OEM co-op rules.",
+      "business": "Automotive · Business / brand",
+      "contribution_status": "Details to document"
+    },
+    {
+      "name": "Rafih Auto Group",
+      "relationship": "Dealer account · eDealer, 2014–2016; agency account, 2016–2018",
+      "industry": "Automotive",
+      "kind": "Dealer account",
+      "text": "Dealer group managed in both eras: inventory and launch search at eDealer, then agency performance work at SearchKings and Search Engine People.",
+      "business": "Automotive · Business / brand"
+    },
+    {
+      "name": "AutoGuide",
+      "relationship": "VerticalScope property · 2 years in automotive",
+      "industry": "Automotive",
+      "kind": "VerticalScope property",
+      "text": "Two years managing AutoGuide at VerticalScope, working with automotive audiences as part of my broader VerticalScope role.",
+      "business": "Automotive · Business / brand"
+    },
+    {
+      "name": "RedFlagDeals",
+      "relationship": "VerticalScope property · 2018–2022",
+      "industry": "Technology",
+      "kind": "VerticalScope property",
+      "text": "VerticalScope property. Canada’s largest bargain-hunting community. Affiliate growth and programmatic arbitrage across a high-traffic consumer audience.",
+      "business": "Technology · Business / brand"
+    },
+    {
+      "name": "N5R",
+      "relationship": "Professional experience",
+      "industry": "Real Estate",
+      "kind": "Professional experience",
+      "text": "Included in my record of businesses, brands, and projects worked with.",
+      "business": "Real Estate · Business / brand",
+      "contribution_status": "Details to document",
+      "status": "draft"
+    },
+    {
+      "name": "Sydenham Project",
+      "relationship": "Professional experience",
+      "industry": "Real Estate",
+      "kind": "Professional experience",
+      "text": "Included in my record of businesses, brands, and projects worked with.",
+      "business": "Real Estate · Project",
+      "contribution_status": "Details to document",
+      "status": "draft"
+    },
+    {
+      "name": "aCondo.ca",
+      "relationship": "Project work · Oct–Dec 2018",
+      "industry": "Real Estate",
+      "kind": "Project work",
+      "text": "Produced and managed project-specific pages for Toronto pre-construction developments, supporting project discovery and buyer inquiries. 39 condo and townhome project pages completed between October 16 and December 6, 2018.",
+      "business": "Real Estate · Project",
+      "featured": true
+    },
+    {
+      "name": "Nobu Condo",
+      "relationship": "Professional experience",
+      "industry": "Real Estate",
+      "kind": "Professional experience",
+      "text": "Included in my record of businesses, brands, and projects worked with.",
+      "business": "Real Estate · Project",
+      "contribution_status": "Details to document",
+      "status": "draft"
+    },
+    {
+      "name": "Panda Condo",
+      "relationship": "Professional experience",
+      "industry": "Real Estate",
+      "kind": "Professional experience",
+      "text": "Included in my record of businesses, brands, and projects worked with.",
+      "business": "Real Estate · Project",
+      "contribution_status": "Details to document",
+      "status": "draft"
+    },
+    {
+      "name": "Thompson Hotel Condo",
+      "relationship": "Professional experience",
+      "industry": "Real Estate",
+      "kind": "Professional experience",
+      "text": "Included in my record of businesses, brands, and projects worked with.",
+      "business": "Real Estate · Project",
+      "contribution_status": "Details to document",
+      "status": "draft"
+    },
+    {
+      "name": "Sugar Wharf Condos",
+      "relationship": "Professional experience",
+      "industry": "Real Estate",
+      "kind": "Professional experience",
+      "text": "Included in my record of businesses, brands, and projects worked with.",
+      "business": "Real Estate · Project",
+      "contribution_status": "Details to document",
+      "status": "draft"
+    },
+    {
+      "name": "IN8 Development",
+      "relationship": "Professional experience",
+      "industry": "Real Estate",
+      "kind": "Professional experience",
+      "text": "Included in my record of businesses, brands, and projects worked with.",
+      "business": "Real Estate · Business / brand",
+      "contribution_status": "Details to document",
+      "status": "draft"
+    },
+    {
+      "name": "connect.ca",
+      "relationship": "Professional experience",
+      "industry": "Real Estate",
+      "kind": "Professional experience",
+      "text": "Included in my record of businesses, brands, and projects worked with.",
+      "business": "Real Estate · Business / brand",
+      "contribution_status": "Details to document",
+      "status": "draft"
+    },
+    {
+      "name": "The Condo Store",
+      "relationship": "Professional experience",
+      "industry": "Real Estate",
+      "kind": "Professional experience",
+      "text": "Included in my record of businesses, brands, and projects worked with.",
+      "business": "Real Estate · Project",
+      "contribution_status": "Details to document",
+      "status": "draft"
+    },
+    {
+      "name": "Royal LePage",
+      "relationship": "Professional experience",
+      "industry": "Real Estate",
+      "kind": "Professional experience",
+      "text": "Included in my record of businesses, brands, and projects worked with.",
+      "business": "Real Estate · Business / brand",
+      "contribution_status": "Details to document",
+      "logo": "/logos/royal-lepage.svg",
+      "logo_source": "https://storage.googleapis.com/www-d.royallepage.ca/media/main/svg/logos/home/rlp.caRLP-Logo-primary-E.svg",
+      "status": "draft"
+    },
+    {
+      "name": "Matrix Mortgage Global",
+      "relationship": "Agency account · SearchKings",
+      "industry": "Finance",
+      "kind": "Agency account",
+      "text": "Mortgage acquisition through paid search.",
+      "business": "Finance · Business / brand"
+    },
+    {
+      "name": "Windsor Family Credit Union",
+      "relationship": "Client engagement · 2025 to present",
+      "industry": "Finance",
+      "kind": "Client engagement",
+      "text": "Paid acquisition and funnel work. Score is lead quality and acquisition cost.",
+      "business": "Finance · Business / brand",
+      "contribution_status": "Details to document"
+    },
+    {
+      "name": "Toronto Gold Bullion",
+      "relationship": "Professional experience",
+      "industry": "Finance",
+      "kind": "Professional experience",
+      "text": "Included in my record of businesses, brands, and projects worked with.",
+      "business": "Finance · Business / brand",
+      "contribution_status": "Details to document",
+      "status": "draft"
+    },
+    {
+      "name": "Visualping",
+      "relationship": "Employer · Paid acquisition",
+      "industry": "Technology",
+      "kind": "Career",
+      "text": "Google, Bing and paid social supporting sign-ups, subscriptions and business demos. Separate role between VerticalScope and Intercap.",
+      "business": "Technology · Business / brand"
+    },
+    {
+      "name": "RateMDs",
+      "relationship": "VerticalScope property · 2018–2022",
+      "industry": "Technology",
+      "kind": "VerticalScope property",
+      "text": "VerticalScope property. Healthcare review platform. Affiliate and programmatic growth across a high-traffic consumer audience.",
+      "business": "Technology · Business / brand"
+    },
+    {
+      "name": "VEGAIN",
+      "relationship": "Banoo client",
+      "industry": "Commerce",
+      "kind": "Client",
+      "text": "Multi-year acquisition and marketing support for a Vancouver-based plant-protein brand.",
+      "business": "Commerce · Business / brand"
+    },
+    {
+      "name": "RealEstateTutoring.com",
+      "relationship": "Independent / Banoo client",
+      "industry": "Commerce",
+      "kind": "Client",
+      "text": "Google, Bing and social campaigns for real-estate education.",
+      "business": "Commerce · Business / brand"
+    },
+    {
+      "name": "ATA Furniture Assembly",
+      "relationship": "Professional experience",
+      "industry": "Commerce",
+      "kind": "Professional experience",
+      "text": "Included in my record of businesses, brands, and projects worked with.",
+      "business": "Commerce · Business / brand",
+      "contribution_status": "Details to document",
+      "status": "draft"
+    },
+    {
+      "name": "TreadmillReviews.net",
+      "relationship": "VerticalScope property · 2018–2022",
+      "industry": "Commerce",
+      "kind": "VerticalScope property",
+      "text": "VerticalScope property. Affiliate review site for fitness equipment — treadmills, ellipticals, exercise bikes, and rowing machines. Qualified traffic to roundup reviews, clicked out to Amazon, Walmart, Best Buy, Sole Fitness, NordicTrack, Echelon, Peloton, and Bowflex.",
+      "business": "Commerce · Business / brand"
+    },
+    {
+      "name": "FitRated",
+      "relationship": "VerticalScope property · 2018–2022",
+      "industry": "Commerce",
+      "kind": "VerticalScope property",
+      "text": "VerticalScope property. Affiliate review site for fitness equipment. Qualified traffic to roundup reviews, clicked out to retail and brand partners.",
+      "business": "Commerce · Business / brand"
+    },
+    {
+      "name": "TheSleepJudge.com",
+      "relationship": "VerticalScope property · 2018–2022",
+      "industry": "Commerce",
+      "kind": "VerticalScope property",
+      "text": "VerticalScope property. Affiliate review site for mattresses. Qualified traffic to mattress roundups, clicked out to Saatva, Avocado, Nectar, GhostBed, Helix, Nest Bedding, Casper, and DreamCloud.",
+      "business": "Commerce · Business / brand"
+    },
+    {
+      "name": "Toyota Nation",
+      "relationship": "VerticalScope property · 2018–2022",
+      "industry": "Automotive",
+      "kind": "VerticalScope property",
+      "text": "VerticalScope property. Toyota owners forum. Programmatic arbitrage: long-tail search traffic bought for pennies, monetized with programmatic ads.",
+      "business": "Automotive · Business / brand"
+    },
+    {
+      "name": "WatchUSeek",
+      "relationship": "VerticalScope property · 2018–2022",
+      "industry": "Commerce",
+      "kind": "VerticalScope property",
+      "text": "VerticalScope property. Watch collectors forum. Programmatic arbitrage: long-tail search traffic bought for pennies, monetized with programmatic ads.",
+      "business": "Commerce · Business / brand"
+    },
+    {
+      "name": "AVS Forum",
+      "relationship": "VerticalScope property · 2018–2022",
+      "industry": "Technology",
+      "kind": "VerticalScope property",
+      "text": "VerticalScope property. Home theatre and consumer electronics community. Programmatic arbitrage: long-tail search traffic bought for pennies, monetized with programmatic ads.",
+      "business": "Technology · Business / brand"
+    },
+    {
+      "name": "Bimmerfest",
+      "relationship": "VerticalScope property · 2018–2022",
+      "industry": "Automotive",
+      "kind": "VerticalScope property",
+      "text": "VerticalScope property. BMW enthusiast community. Programmatic arbitrage: long-tail search traffic bought for pennies, monetized with programmatic ads.",
+      "business": "Automotive · Business / brand"
+    },
+    {
+      "name": "Mr. Rooter",
+      "relationship": "Agency account · SearchKings / Search Engine People, 2016–2018",
+      "industry": "Home Services",
+      "kind": "Agency account",
+      "text": "Skilled-trades performance program in a 70 plus account portfolio. Accountability was lead quality, conversion, and acquisition economics.",
+      "business": "Home Services · Business / brand",
+      "contribution_status": "Details to document"
+    },
+    {
+      "name": "Sobha Dubai",
+      "relationship": "Campaign work · 2025",
+      "industry": "Real Estate",
+      "kind": "Campaign work",
+      "business": "Real Estate · Campaign",
+      "text": "Campaign planning and paid search execution for Sobha Siniya Island and Sobha Central: Google Search and Display, Meta awareness and retargeting, project-specific landing pages, forms, WhatsApp follow-up, targeting Australia, London, and India."
+    },
+    {
+      "name": "Pre-construction buyer inquiries",
+      "relationship": "Buyer inquiry routing · 2019–2021",
+      "industry": "Real Estate",
+      "kind": "Project work",
+      "business": "Real Estate · Project",
+      "text": "Supported project-specific inquiry capture and routed buyer leads to broker partners for follow-up.",
+      "tier": "full-list"
+    }
+  ]
 }

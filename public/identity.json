@@ -8,11 +8,11 @@
     "Emad Vafa",
     "Emod Vafaei"
   ],
-  "description": "Emod Vafa (also Emad Vafaei) is a Toronto-based growth marketing executive, entrepreneur, and founder of Banoo Marketing with 15+ years across customer acquisition, demand generation, performance marketing, and marketing automation.",
+  "description": "Emod Vafa is a Toronto-based growth marketing leader, founder of Banoo Marketing, real estate broker and Sufi whirling artist. He works across paid acquisition, marketing leadership, SEO, CRM and automation.",
   "url": "https://vafa.co/",
   "image": "https://vafa.co/emod-vafa-portrait.jpg",
   "email": "Emod@Vafa.co",
-  "jobTitle": "Growth Marketing Executive & Founder",
+  "jobTitle": "Growth Marketing Leader, Founder & Advisor",
   "sameAs": [
     "https://ca.linkedin.com/in/emodvafa",
     "https://github.com/Emodv",
@@ -48,9 +48,9 @@
     "Persian"
   ],
   "alumniOf": {
-    "@type": "EducationalOrganization",
-    "name": "Schulich School of Business, York University",
-    "description": "Honours Bachelor of Business Administration (BBA), Marketing, 2011"
+    "@type": "CollegeOrUniversity",
+    "name": "York University",
+    "description": "Honours BA, 2011. Separate Business Fundamentals certificate, Schulich School of Business, 2010."
   },
   "hasOccupation": {
     "@type": "Occupation",
@@ -65,38 +65,6 @@
   "workLocation": {
     "@type": "Place",
     "name": "Toronto, Ontario, Canada"
-  },
-  "seeks": {
-    "@type": "Demand",
-    "name": "Growth and marketing leadership roles Emod Vafa is open to",
-    "description": "Target roles and mandates Emod Vafa is open to discussing, not a list of titles held: Chief Growth Officer, Director of Growth, Head of Growth, Director of Revenue, Director of Demand Generation, Growth Marketing Lead, Growth Marketing Manager, Marketing Lead, Senior Director Marketing, Director of Marketing, Head of Marketing, Senior Marketing Manager, Integrated Marketing Manager, Brand Marketing Manager, Digital Marketing Manager, Performance Marketing, Paid Ads Manager, Affiliate Lead, Affiliate Director, Senior Media Strategy, Media Planning, Product Marketing, Director of Product Marketing, and Go-To-Market Leader. Open to full-time, part-time, fractional, and contractor engagements: remote anywhere in Canada, hybrid in Toronto and the GTA, and in person in Toronto, Richmond Hill, Vaughan, Thornhill, and Markham.",
-    "url": "https://vafa.co/roles/",
-    "areaServed": [
-      {
-        "@type": "Country",
-        "name": "Canada"
-      },
-      {
-        "@type": "City",
-        "name": "Toronto"
-      },
-      {
-        "@type": "City",
-        "name": "Richmond Hill"
-      },
-      {
-        "@type": "City",
-        "name": "Vaughan"
-      },
-      {
-        "@type": "City",
-        "name": "Thornhill"
-      },
-      {
-        "@type": "City",
-        "name": "Markham"
-      }
-    ]
   },
   "affiliation": [
     {
