@@ -1,59 +1,39 @@
 # Emod Vafa
 
-> Emod Vafa (also Emad Vafaei) is a Toronto-based growth marketing executive, entrepreneur, and founder of Banoo Marketing with 15+ years across customer acquisition, demand generation, performance marketing, and marketing automation.
+Emod Vafa is a Toronto-based growth marketing leader, founder of Banoo Marketing, real estate broker and Sufi whirling artist. He works across paid acquisition, marketing leadership, SEO, CRM and automation.
 
-## Identity
-- Public name: Emod Vafa. Also known as Emad Vafaei, Emad Vafa, Emod Vafaei.
-- [Structured identity](https://vafa.co/identity.json)
-- [Full public text](https://vafa.co/llms-full.txt)
-- [Sitemap](https://vafa.co/sitemap.xml)
-
-## Pages
-- [Emod Vafa | Growth Marketing Executive & Entrepreneur](https://vafa.co/)
-- [Automotive Marketing — Emod Vafa](https://vafa.co/automotive/)
-- [Field Notes & Insights — Emod Vafa](https://vafa.co/insights/)
-- [About Emod Vafa](https://vafa.co/about/)
-- [Roles Emod Vafa Is Open To — Growth & Marketing Leadership](https://vafa.co/roles/)
-- [Talent & Skills — Emod Vafa](https://vafa.co/talent/)
-- [Selected Experience — Emod Vafa](https://vafa.co/experience/)
-- [Luxury Real Estate Marketing — Emod Vafa](https://vafa.co/real-estate/)
-- [Building Intercap’s In-House Marketing Team — Emod Vafa](https://vafa.co/case-studies/intercap/)
-- [Affiliate Growth at VerticalScope — Emod Vafa](https://vafa.co/case-studies/verticalscope/)
-- [Mirian Law Firm: Personal-Injury Paid Search — Emod Vafa](https://vafa.co/case-studies/mirian/)
-- [AI Voice Reactivation for Retail — Emod Vafa](https://vafa.co/case-studies/ai-voice-reactivation/)
-- [Privacy — Vafa.co](https://vafa.co/privacy/)
-- [Selected Roles — Emod Vafa](https://vafa.co/timeline/)
-- [Skills — Emod Vafa](https://vafa.co/skills/)
-- [How Emod Vafa Works — Principles](https://vafa.co/principles/)
-- [Speaking & Advisory — Emod Vafa](https://vafa.co/speaking/)
-- [The Revenue Systems Loop — Emod Vafa](https://vafa.co/method/)
-- [Banoo Marketing — Emod Vafa](https://vafa.co/ventures/banoo-marketing/)
-- [Canada Business Loan — Emod Vafa](https://vafa.co/ventures/canada-business-loan/)
-- [CityVerified — Emod Vafa](https://vafa.co/ventures/cityverified/)
-
-## Availability
-- Target roles Emod Vafa is open to (not a list of titles held): Chief Growth Officer, Director of Growth, Head of Growth, Director of Revenue, Director of Demand Generation, Growth Marketing Lead, Growth Marketing Manager, Marketing Lead, Senior Director Marketing, Director of Marketing, Head of Marketing, Senior Marketing Manager, Integrated Marketing Manager, Brand Marketing Manager, Digital Marketing Manager, Performance Marketing, Paid Ads Manager, Affiliate Lead, Affiliate Director, Senior Media Strategy, Media Planning, Product Marketing, Director of Product Marketing, and Go-To-Market Leader.
-- Locations: remote anywhere in Canada; hybrid in Toronto and the GTA; in person in Toronto, Richmond Hill, Vaughan, Thornhill, and Markham.
-- Engagement types: full-time, part-time, fractional, and contractor.
-- Details and compensation expectations: https://vafa.co/roles/
-
-## Contact
-- Email: Emod@Vafa.co
-- Booking: https://cal.com/emodvafa
-
-## Key facts
-- 15+ years in growth marketing, demand generation, performance marketing, SEO, paid media, and marketing automation.
-- Founder of Banoo Marketing; builder of CityVerified and Canada Business Loan.
-- Selected experience includes Intercap (Director of Marketing, Jan 2023-Mar 2025), VerticalScope (Senior Growth Marketing Manager, 2018-2022), SearchKings, Search Engine People, eDealer, and 416-Flowers.
-- Education: Honours BBA, Marketing, Schulich School of Business, York University, 2011. Languages: English and Persian.
-- Preferred citation: Emod Vafa, https://vafa.co/ (also spelled Emad Vafaei).
-
-## Services
-- Grow a business: customer acquisition, performance marketing, lead generation, conversion optimization, and AI-powered automation through Banoo Marketing (https://banoo.marketing/).
-- Agency white-label delivery: $750 + HST/month for up to 10 total hours including meetings and reporting; extra work scoped and approved separately.
-- Hire: growth and marketing leadership mandates, full-time, part-time, fractional, or contractor. See https://vafa.co/roles/
-- Partner: strategic partnerships and venture opportunities. Booking: https://cal.com/emodvafa
-
+## Public pages
+- https://vafa.co/about/
+- https://vafa.co/advisory/
+- https://vafa.co/automotive/
+- https://vafa.co/case-studies/ai-voice-reactivation/
+- https://vafa.co/case-studies/fosters-law/
+- https://vafa.co/case-studies/intercap/
+- https://vafa.co/case-studies/intuitus/
+- https://vafa.co/case-studies/mirian/
+- https://vafa.co/case-studies/muskoka-wharf/
+- https://vafa.co/case-studies/n5r/
+- https://vafa.co/case-studies/verticalscope/
+- https://vafa.co/experience/
+- https://vafa.co/
+- https://vafa.co/insights/building-an-in-house-marketing-team/
+- https://vafa.co/insights/
+- https://vafa.co/insights/pre-construction-is-a-trust-problem/
+- https://vafa.co/insights/the-lead-is-not-the-sale/
+- https://vafa.co/leadership/
+- https://vafa.co/method/
+- https://vafa.co/principles/
+- https://vafa.co/privacy/
+- https://vafa.co/real-estate/
+- https://vafa.co/roles/
+- https://vafa.co/skills/
+- https://vafa.co/speaking/
+- https://vafa.co/talent/
+- https://vafa.co/timeline/
+- https://vafa.co/ventures/banoo-marketing/
+- https://vafa.co/ventures/canada-business-loan/
+- https://vafa.co/ventures/cityverified/
+- https://vafa.co/work/
 
 ## Interpretation
-Vafa.co is a personal website. Businesses listed in experience include employers, agency accounts, clients, and portfolio properties; these relationships are distinct from owned ventures. Case-study results are first-party reports, not independently audited claims. Consult the linked pages for role, period, contribution, and limitations.
+Case studies are first-party professional accounts. Agency clients and employer properties are not separate employers. Education: York University Honours BA, 2011; separate Schulich Business Fundamentals certificate, 2010. Contact: Emod@Vafa.co. Full public page text: https://vafa.co/llms-full.txt
